@@ -1,0 +1,891 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日籌碼研究 2026-12-17</title>
+<style>
+:root{--ink:#1f2933;--muted:#697681;--line:#d8dee5;--paper:#fff;--wash:#f5f7f9;--blue:#286f9b;--gold:#b98527;--orange:#c6542d;--olive:#647647}
+*{box-sizing:border-box}body{margin:0;background:var(--wash);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif;letter-spacing:0}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}header{background:#101820;color:#fff;padding:34px max(24px,calc((100vw - 1240px)/2)) 28px}header h1{font-size:30px;margin:6px 0 8px}header p{margin:0;color:#b9c4cc}.eyebrow{font:700 12px ui-monospace,SFMono-Regular,monospace;color:var(--gold)}main{max-width:1240px;margin:auto}.database-link{display:flex;justify-content:flex-end;padding:14px 20px;background:var(--paper);border-bottom:1px solid var(--line)}.database-link a{display:inline-flex;padding:9px 12px;background:var(--ink);color:#fff;font-size:13px;font-weight:800;text-decoration:none}.kpis{display:grid;grid-template-columns:repeat(5,1fr);border-bottom:1px solid var(--line);background:var(--paper)}.kpi{padding:20px;border-right:1px solid var(--line)}.kpi:last-child{border-right:0}.kpi span{display:block;color:var(--muted);font-size:12px}.kpi b{display:block;font-size:22px;margin-top:6px}.visuals{display:grid;grid-template-columns:2fr 1fr;gap:18px;padding:24px;background:var(--paper)}figure{margin:0;border-top:3px solid var(--ink);padding-top:12px}figure img{display:block;width:100%;height:auto}figcaption{font-size:12px;color:var(--muted);margin-top:8px}.pipeline{padding:0 24px 24px;background:var(--paper)}.band{padding:28px 24px;border-top:1px solid var(--line);background:var(--paper)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:16px}.section-head h2{margin:3px 0 0;font-size:22px}.section-head p{margin:0;max-width:560px;color:var(--muted);font-size:14px}.method-note{margin:0;color:var(--muted);font-size:13px;line-height:1.7}.table-wrap{overflow:auto;border-top:1px solid var(--ink)}table{width:100%;border-collapse:collapse;min-width:1720px}th,td{padding:13px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}thead th{font-size:12px;color:var(--muted);background:#f8f9fa;position:sticky;top:0}td b,td strong{font-size:14px}td small{display:block;color:var(--muted);margin-top:5px;line-height:1.4}.stock-link{color:var(--ink);white-space:nowrap}.status{border-left:3px solid var(--muted);padding-left:7px;font-weight:800}.status-ready{border-color:#267358;color:#267358}.status-wait{border-color:#b98527;color:#8a651d}.status-risk{border-color:#c6542d;color:#c6542d}.positive{font-size:13px;line-height:1.45}.risk{color:var(--orange)}.source-link{display:block;margin-top:7px;font-size:11px;font-weight:700}.news a,.news span{display:block;font-size:12px;line-height:1.4;margin-bottom:8px}.news a small{font-size:10px}.empty{padding:24px;border-top:1px solid var(--line);color:var(--muted)}.history-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.history img{width:100%}.history table{min-width:620px}.market-news{margin:0;padding:0;list-style:none;border-top:1px solid var(--ink)}.market-news li{padding:10px 0;border-bottom:1px solid var(--line)}.market-news span{display:block;color:var(--muted);font-size:11px;margin-top:3px}footer{max-width:1240px;margin:auto;padding:20px 24px 40px;color:var(--muted);font-size:12px}
+@media(max-width:820px){header{padding:24px 18px}header h1{font-size:24px}.kpis{grid-template-columns:repeat(2,1fr)}.kpi:nth-child(2n){border-right:0}.visuals,.history-grid{grid-template-columns:1fr}.visuals,.band,.pipeline{padding-left:16px;padding-right:16px}.section-head{display:block}.section-head p{margin-top:8px}}
+</style></head><body>
+<header><span class="eyebrow">ROBERTO STOCK RESEARCH</span><h1>每日籌碼研究</h1><p>2026-12-17 · 法人加速度 × 相對強弱／量價 × 融資籌碼 × 每週集保 × 基本面</p></header>
+<main>
+  <div class="database-link"><a href="../../leaderboard.html">開啟資料庫排行榜與個股 Chart</a></div>
+  <section class="kpis">
+    <div class="kpi"><span>市場情緒</span><b>偏空</b></div>
+    <div class="kpi"><span>近5日法人合計</span><b>-4,568,688 張</b></div>
+    <div class="kpi"><span>篩選池上漲比例</span><b>29.5%</b></div>
+    <div class="kpi"><span>籌碼好 / RSI低</span><b>15 檔</b></div>
+    <div class="kpi"><span>籌碼差 / 價跌</span><b>15 檔</b></div>
+  </section>
+  <section class="visuals"><figure><img src="quadrant_map.png" alt="每日法人分數與五日價格報酬象限圖"><figcaption>橫軸以原本 Stock 的近5日三大法人流向為主；集保只做每週排序確認。</figcaption></figure><figure><img src="group_counts.png" alt="四類訊號股票數"><figcaption>四組每天依法人、RSI與價格更新，不等待每週集保換日。</figcaption></figure></section>
+  <section class="pipeline"><figure><img src="signal_pipeline.png" alt="每日籌碼研究流程示意圖"></figure></section>
+  <section class="band"><div class="section-head"><div><span class="eyebrow">EPS × PE VALUATION</span><h2>法人常用的相對估值</h2></div><p>顯示保守、基準與樂觀估值帶，不把單一數字包裝成精準目標價。</p></div><p class="method-note">最新累計 EPS 依季數年化 × 同產業有效 P/E 的 Q25／中位數／Q75。排除本公司、非正 P/E，並以 1.5×IQR 排除離群值。估值帶是公開資料篩選值，不是法人目標價；未使用分析師預估 EPS。</p></section>
+  <section class="band"><div class="section-head"><div><span class="eyebrow">MOOD × MONEY</span><h2>情緒與籌碼雷達</h2></div><p>熱度代表被討論程度；情緒分與法人方向分開計算。熱門不等於適合追價，樣本不足也不硬判多空。</p></div><div class="table-wrap"><table><thead><tr><th>股票</th><th>情緒</th><th>討論熱度</th><th>情緒 × 籌碼</th><th>情緒 × 基本面</th></tr></thead><tbody>
+      <tr>
+        <td><strong>2891 中信金</strong><small>同步轉弱</small></td>
+        <td><b>情緒高漲 +44.4</b><small>信心 100</small></td>
+        <td><b>100</b><small>2 篇 / 119 留言 / 3 則新聞</small></td>
+        <td>熱門但法人撤退<small>法人分 -4.2</small></td>
+        <td>基本面與情緒共振<small>基本面分 +1.0</small></td>
+      </tr>
+    
+      <tr>
+        <td><strong>2313 華通</strong><small>同步轉弱</small></td>
+        <td><b>中性分歧 -5.4</b><small>信心 73</small></td>
+        <td><b>88</b><small>1 篇 / 63 留言 / 2 則新聞</small></td>
+        <td>高熱分歧<small>法人分 -6.5</small></td>
+        <td>基本面與情緒分歧<small>基本面分 +3.6</small></td>
+      </tr>
+    
+      <tr>
+        <td><strong>4979 華星光</strong><small>低檔集中</small></td>
+        <td><b>偏空 -32.4</b><small>信心 43</small></td>
+        <td><b>56</b><small>1 篇 / 0 留言 / 3 則新聞</small></td>
+        <td>法人布局、市場悲觀<small>法人分 +6.0</small></td>
+        <td>基本面佳、情緒悲觀<small>基本面分 +3.6</small></td>
+      </tr>
+    
+      <tr>
+        <td><strong>1802 台玻</strong><small>同步轉弱</small></td>
+        <td><b>中性分歧 +0.0</b><small>信心 30</small></td>
+        <td><b>46</b><small>0 篇 / 0 留言 / 3 則新聞</small></td>
+        <td>情籌混合<small>法人分 -5.7</small></td>
+        <td>基本面與情緒分歧<small>基本面分 +3.6</small></td>
+      </tr>
+    
+      <tr>
+        <td><strong>6190 萬泰科</strong><small>同步轉弱</small></td>
+        <td><b>中性分歧 +9.9</b><small>信心 30</small></td>
+        <td><b>46</b><small>0 篇 / 0 留言 / 3 則新聞</small></td>
+        <td>情籌混合<small>法人分 -4.4</small></td>
+        <td>基本面與情緒分歧<small>基本面分 +3.0</small></td>
+      </tr>
+    
+      <tr>
+        <td><strong>6269 台郡</strong><small>同步轉弱</small></td>
+        <td><b>中性分歧 +0.0</b><small>信心 30</small></td>
+        <td><b>46</b><small>0 篇 / 0 留言 / 3 則新聞</small></td>
+        <td>情籌混合<small>法人分 -3.5</small></td>
+        <td>基本面與情緒分歧<small>基本面分 -2.1</small></td>
+      </tr>
+    
+      <tr>
+        <td><strong>6443 元晶</strong><small>同步轉弱</small></td>
+        <td><b>偏空 -29.7</b><small>信心 30</small></td>
+        <td><b>46</b><small>0 篇 / 0 留言 / 3 則新聞</small></td>
+        <td>情籌雙弱<small>法人分 -4.4</small></td>
+        <td>基本面與情緒雙弱<small>基本面分 -3.8</small></td>
+      </tr>
+    
+      <tr>
+        <td><strong>6614 資拓宏宇</strong><small>價籌背離</small></td>
+        <td><b>中性分歧 +0.0</b><small>信心 30</small></td>
+        <td><b>46</b><small>0 篇 / 0 留言 / 3 則新聞</small></td>
+        <td>情籌混合<small>法人分 -5.3</small></td>
+        <td>基本面與情緒分歧<small>基本面分 +3.0</small></td>
+      </tr>
+    
+      <tr>
+        <td><strong>6416 瑞祺電通</strong><small>價籌背離</small></td>
+        <td><b>中性分歧 +0.0</b><small>信心 30</small></td>
+        <td><b>46</b><small>0 篇 / 0 留言 / 3 則新聞</small></td>
+        <td>情籌混合<small>法人分 -5.7</small></td>
+        <td>基本面與情緒分歧<small>基本面分 +3.6</small></td>
+      </tr>
+    
+      <tr>
+        <td><strong>2374 佳能</strong><small>價籌背離</small></td>
+        <td><b>偏多 +29.7</b><small>信心 30</small></td>
+        <td><b>46</b><small>0 篇 / 0 留言 / 3 則新聞</small></td>
+        <td>熱門但法人撤退<small>法人分 -6.5</small></td>
+        <td>基本面與情緒共振<small>基本面分 +3.0</small></td>
+      </tr>
+    
+      <tr>
+        <td><strong>8033 雷虎</strong><small>價籌背離</small></td>
+        <td><b>中性分歧 +0.0</b><small>信心 30</small></td>
+        <td><b>46</b><small>0 篇 / 0 留言 / 3 則新聞</small></td>
+        <td>情籌混合<small>法人分 -3.5</small></td>
+        <td>基本面與情緒分歧<small>基本面分 +0.5</small></td>
+      </tr>
+    
+      <tr>
+        <td><strong>6245 立端</strong><small>強勢過熱</small></td>
+        <td><b>偏多 +29.7</b><small>信心 30</small></td>
+        <td><b>46</b><small>0 篇 / 0 留言 / 3 則新聞</small></td>
+        <td>情籌共振<small>法人分 +4.5</small></td>
+        <td>基本面與情緒共振<small>基本面分 +3.6</small></td>
+      </tr>
+    </tbody></table></div></section>
+  
+      <section class="band" id="good_low_rsi">
+        <div class="section-head"><div><span class="eyebrow">01</span><h2>籌碼好 / RSI低</h2></div><p>優先研究基本面；法人續買且價格止穩時，才適合分批觀察。</p></div>
+        
+    <div class="table-wrap"><table>
+      <thead><tr><th>股票 / 確認狀態</th><th>每日法人分</th><th>浦男式近似</th><th>法人加速度</th><th>RSI / 相對強弱</th><th>量價確認</th><th>融資融券</th><th>每週集保確認</th><th>基本面</th><th>EPS × 同業 P/E 估值</th><th>情緒 / 情籌</th><th>近期消息</th><th>論壇討論</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=8112" target="_blank" rel="noreferrer"><strong>8112</strong> 至上</a><small class="status status-wait">等待確認 · 84 分</small><small>籌碼有訊號，但價格尚未確認</small></td>
+          <td><b>+4.1</b><small>法人 +3,070 張 / 5 天</small></td>
+          <td><b class="status status-wait">接近 · 76</b><small>法人籌碼偏多；法人買盤加速；買超具延續性；留意未站月線、中期均線未翻多</small></td>
+          <td><b>+1,869 張</b><small>近3日 +2,283 / 連續 +5 日</small></td>
+          <td><b>43.4</b><small>相對大盤 +4.3%</small></td>
+          <td><b>量比 0.91</b><small>確認分 +2.1</small><small class="risk">收盤跌破20日線；20日線低於60日線</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>-0.60 pp</b><small>1000張 -0.42 pp</small></td>
+          <td><span class="positive">單月營收年增 +45.3%；累計營收年增 +168.6%；2026 Q3 累計 EPS 17.45</span><small class="risk">2026 Q3 累計營益率 3.4%</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=8112" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 205.7</b><small>估值帶 153.8–270.4</small><small>現價 76.60 · 低於估值帶 · 距基準 +168.5%</small><small>2026 Q3 累計 EPS 17.45 → 年化 23.27</small><small>電子通路同業 P/E 6.61／8.84／11.62 · n=27 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.twse.com.tw/rwd/zh/afterTrading/BWIBBU_d?date=20261217&amp;selectType=ALL&amp;response=html" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>樣本不足 +9.9</b><small>熱度 28 / 信心 10</small><small class="risk">情緒樣本不足</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSzBFWHcwNnZ3bDFHODhnUTZic19Nd0ZwYzZseWQ1SlJITUk3ODFrWXdqVV9neWZha2REY2lHbHJaZHlHbzI1WVRpVGNKQXdDN2Jqc0hEenB6aldHR3EyVUZDVWJ1MlFJUlRTVVRtOVJDZTByUWRKZlVXeFM1eWQ3N2RxWnE3TzJ0?oc=5" target="_blank" rel="noreferrer">《投信買超9-4》裕民(801)、至上(775)、中鼎(723)<small>富聯網 · 12/17</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=5439" target="_blank" rel="noreferrer"><strong>5439</strong> 高技</a><small class="status status-wait">等待確認 · 75 分</small><small>籌碼有訊號，但價格尚未確認</small></td>
+          <td><b>+6.2</b><small>法人 +1,181 張 / 5 天</small></td>
+          <td><b class="status status-risk">未命中 · 57</b><small>法人籌碼偏多；法人買盤加速；買超具延續性；留意未站月線、中期均線未翻多</small></td>
+          <td><b>+171 張</b><small>近3日 +675 / 連續 +5 日</small></td>
+          <td><b>39.2</b><small>相對大盤 -14.4%</small></td>
+          <td><b>量比 0.99</b><small>確認分 -1.0</small><small class="risk">收盤跌破20日線；20日線低於60日線；近20日弱於大盤</small></td>
+          <td><b>-0.4%</b><small>融資 -19 張 / 融券 +1 張</small></td>
+          <td><b>+0.51 pp</b><small>1000張 +0.67 pp</small></td>
+          <td><span class="positive">累計營收年增 +14.4%；2026 Q3 累計 EPS 13.24；2026 Q3 累計營益率 16.8%</span><small class="risk">單月營收年增 -40.6%</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=5439" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 349.4</b><small>估值帶 233.9–499.9</small><small>現價 109.5 · 低於估值帶 · 距基準 +219.1%</small><small>2026 Q3 累計 EPS 13.24 → 年化 17.65</small><small>電子零組件同業 P/E 13.25／19.79／28.32 · n=142 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.tpex.org.tw/openapi/v1/tpex_mainboard_peratio_analysis" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>樣本不足 +0.0</b><small>熱度 0 / 信心 0</small><small class="risk">情緒樣本不足</small></td>
+          <td class="news"><span>近期沒有通過股票語境篩選的新聞</span></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=8932" target="_blank" rel="noreferrer"><strong>8932</strong> 智通*</a><small class="status status-wait">等待確認 · 73 分</small><small>籌碼有訊號，但價格尚未確認</small></td>
+          <td><b>+6.0</b><small>法人 +13,644 張 / 5 天</small></td>
+          <td><b class="status status-risk">未命中 · 45</b><small>法人籌碼偏多；法人買盤加速；買超具延續性；留意未站月線、中期均線未翻多</small></td>
+          <td><b>+11,796 張</b><small>近3日 +12,783 / 連續 +6 日</small></td>
+          <td><b>23.9</b><small>相對大盤 -42.3%</small></td>
+          <td><b>量比 5.26</b><small>確認分 -1.6</small><small class="risk">收盤跌破20日線；20日線低於60日線；近20日弱於大盤</small></td>
+          <td><b>-6.4%</b><small>融資 -2,396 張 / 融券 +0 張</small></td>
+          <td><b>-0.84 pp</b><small>1000張 -1.28 pp</small></td>
+          <td><span class="positive">單月營收年增 +48.1%；累計營收年增 +17.4%；2026 Q3 累計 EPS 1.60</span><small class="risk">仍需觀察下一期財報延續性</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=8932" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 40.62</b><small>估值帶 27.11–58.05</small><small>現價 32.70 · 估值帶內 · 距基準 +24.2%</small><small>2026 Q3 累計 EPS 1.60 → 年化 2.13</small><small>數位雲端同業 P/E 12.71／19.04／27.21 · n=28 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.tpex.org.tw/openapi/v1/tpex_mainboard_peratio_analysis" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>偏多 +29.7</b><small>熱度 46 / 信心 30</small><small class="risk">情籌共振</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxPdnljZnhid1hLSV9rTzJYa3VYekJOX2c5X3pwRmppNFNTaE9WVVE3X29xR1E0TFgxVFE2cUItSWN6X1R1QVJSV1U3dWozM0VNaHkwTEk1YnA4RkhtbnpuU0NrVk51YXYzNWhrYXl3b2hkVXVfQWl3aHdQQ2ZyS0Q4NFZoQkZ6SmJ4MUE?oc=5" target="_blank" rel="noreferrer">智通*(8932)印度業務發展不如預期，利空引爆股價下殺-朱家泓X林穎<small>CMoney投資網誌 · 12/17</small></a><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE5nRno3R3RTTHJOQ1JCSEROMkVtalVLVUpFMFhRLVVCZGhCQ1o5MU5xMGJlZ1ZLOFNIdXctZXhJRDlVNTZ5cFZDZjRpVXRBcG9VdHU1VW9oMFM?oc=5" target="_blank" rel="noreferrer">8932 智通* - 會不會跌到我在宏大拉鏈時代買的1塊錢成本？ - 股市爆料同學會<small>CMoney · 12/15</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=6672" target="_blank" rel="noreferrer"><strong>6672</strong> 騰輝電子-KY</a><small class="status status-wait">等待確認 · 81 分</small><small>籌碼有訊號，但價格尚未確認</small></td>
+          <td><b>+5.0</b><small>法人 +2,591 張 / 4 天</small></td>
+          <td><b class="status status-wait">接近 · 80</b><small>法人籌碼偏多；法人買盤加速；買超具延續性；留意未站月線、中期均線未翻多</small></td>
+          <td><b>+1,837 張</b><small>近3日 +1,739 / 連續 +4 日</small></td>
+          <td><b>48.0</b><small>相對大盤 +3.8%</small></td>
+          <td><b>量比 1.00</b><small>確認分 +2.0</small><small class="risk">收盤跌破20日線；20日線低於60日線</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>-5.09 pp</b><small>1000張 -3.58 pp</small></td>
+          <td><span class="positive">單月營收年增 +260.2%；累計營收年增 +101.5%；2026 Q3 累計 EPS 10.97</span><small class="risk">仍需觀察下一期財報延續性</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=6672" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 288.6</b><small>估值帶 192.2–413.4</small><small>現價 377.0 · 估值帶內 · 距基準 -23.4%</small><small>2026 Q3 累計 EPS 10.97 → 年化 14.63</small><small>電子零組件同業 P/E 13.14／19.73／28.26 · n=142 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.twse.com.tw/rwd/zh/afterTrading/BWIBBU_d?date=20261217&amp;selectType=ALL&amp;response=html" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>偏多 +29.7</b><small>熱度 46 / 信心 30</small><small class="risk">情籌共振</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxNWU9zMWJzcWNIa2dtQW90X05xcjJtMll3LVBDd1FpMFJwMUQ3R2hSbUdkYXZ6dXU3Wkd0QUdvaXFTc1RXRjNqakFEUGZWOXJ6T3BBalpfaWlzd3dPM3oxOG54dllDREQ4QktSTW1ncDU2OElwclJtUGR4OTNURnNpeE9LQl9QaWJ1elJ1OGZn?oc=5" target="_blank" rel="noreferrer">【11:39 即時新聞】騰輝電子-KY(6672)攻上漲停，法人與主力買盤同步點火<small>CMoney投資網誌 · 12/17</small></a><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXRTWVdWMVJQU0xMamNXME9rdnREZmJMS0t4ZFpDVkI4T2NVTDRFcHFpMnlxUURRanBmYU9VY0h1R3JpT3lUU19PYll5b1lnNjVyOW13THUtdXFaaXJrZ3E3YkFRemEwcjJhUUc5NTVtYkdKakp0TWN2TVNVVmMyLWFERG1uOXJxbW1KbG9R?oc=5" target="_blank" rel="noreferrer">【11:10 即時新聞】騰輝電子-KY(6672) 股價走強，市場聚焦高成長預期<small>CMoney投資網誌 · 12/16</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=2376" target="_blank" rel="noreferrer"><strong>2376</strong> 技嘉</a><small class="status status-wait">等待確認 · 72 分</small><small>籌碼有訊號，但價格尚未確認</small></td>
+          <td><b>+5.7</b><small>法人 +6,655 張 / 5 天</small></td>
+          <td><b class="status status-wait">接近 · 61</b><small>法人籌碼偏多；法人買盤加速；買超具延續性；留意未站月線、中期均線未翻多</small></td>
+          <td><b>+2,369 張</b><small>近3日 +4,492 / 連續 +5 日</small></td>
+          <td><b>36.8</b><small>相對大盤 -7.7%</small></td>
+          <td><b>量比 2.04</b><small>確認分 -0.9</small><small class="risk">收盤跌破20日線；20日線低於60日線；近20日弱於大盤</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>-1.89 pp</b><small>1000張 -1.49 pp</small></td>
+          <td><span class="positive">單月營收年增 +104.9%；累計營收年增 +74.1%；2026 Q3 累計 EPS 30.52</span><small class="risk">2026 Q3 累計營益率 7.0%</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=2376" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 572.5</b><small>估值帶 428.1–821.6</small><small>現價 239.0 · 低於估值帶 · 距基準 +139.6%</small><small>2026 Q3 累計 EPS 30.52 → 年化 40.69</small><small>電腦及週邊同業 P/E 10.52／14.07／20.19 · n=84 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.twse.com.tw/rwd/zh/afterTrading/BWIBBU_d?date=20261217&amp;selectType=ALL&amp;response=html" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>偏空 -29.7</b><small>熱度 46 / 信心 30</small><small class="risk">法人布局、市場悲觀</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxOOE96dC1IaUdXeG54Vl9nUFQ0RGI1aU5mRWtCSFhuZEYxSENNb2ZlLTQ5Q2dDWjFPWnAxYlRVbUJDUGlKZHNsOG5lWVRhWi1DemNmSlphdTd0eXVsOHdMSjltbjdFQ3JWR0ltbjYzbW5pVHdWS0ZMcDFjY0JvVEYzVXRvMm91S0kwVXJzb1Q4Sm9zbnh5b043RkNjNW9CQXc?oc=5" target="_blank" rel="noreferrer">黃仁勳一罐啤酒變傷疤！技嘉股價從402元摔到202元，謝金河：跌勢已有些過頭<small>數位時代 · 12/16</small></a><a href="https://news.google.com/rss/articles/CBMixwNBVV95cUxPS2c3OF9OWnNUWGJaTGFiNHJUQ2UwcFV0ejRLMnFhR3BKbkIwdjZFbkNNR2t6Mml2MHVqTjRWcTRrNUgwa3I0R1oyc2ZrTVJpY1ZiYWhFTW1OZ2w5WWl0b3B6LVlZV0FOejJ5VVJrNXVkN05XT2ZjMGRCeWEwSmZwWmRVTWVJb1R3YmlpRVlvZkkySzRkNkM4QlFyaTgwY0s1aDQyNEdEOXZXSUVjY1B6X2dCUi1sM0NZbmZjNUhueDktZmVPNkRNdFRqYkpPVHZ6cW9kbEh2RkppX3llc3RKNjdZWEJMUmtyZlBNWGJXdDd1WnhGTjJ2U0ZOclBIWkhtNzBpUXF3NTVPRmxzTGg4RU5PRF96elQtaTdqNGY1YXFkOFh4cUREVEFpVlN5NUYyd1hNS21aeUtsM3dMQmozUmhaN2pfam1VOURHblNqVGpxQm53RENZWWpXb1NoNEF4N053VkV2cjNkZEJoTEU3b3pfWm5pSkJIZlpvTmNwVEt5M19IWUZEZkFQdEVfcHkxTi1WR2JNSm1Fb2FOZXV5UTQ2b1hoRFRzTFM1VFNyMzJKSWJtMnpELUlDalBQamhpY3NpcGJzRQ?oc=5" target="_blank" rel="noreferrer">董座喊話也沒用？技嘉遭外資降評...重挫8%寫9個月低點 分析師：先別接刀<small>Yahoo股市 · 12/14</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=4979" target="_blank" rel="noreferrer"><strong>4979</strong> 華星光</a><small class="status status-wait">等待確認 · 67 分</small><small>籌碼有訊號，但價格尚未確認</small></td>
+          <td><b>+6.0</b><small>法人 +1,693 張 / 5 天</small></td>
+          <td><b class="status status-risk">未命中 · 55</b><small>法人籌碼偏多；法人買盤加速；買超具延續性；留意未站月線、中期均線未翻多</small></td>
+          <td><b>+1,793 張</b><small>近3日 +885 / 連續 +5 日</small></td>
+          <td><b>49.1</b><small>相對大盤 -10.1%</small></td>
+          <td><b>量比 0.59</b><small>確認分 -2.4</small><small class="risk">收盤跌破20日線；20日線低於60日線；近20日弱於大盤；成交量不足</small></td>
+          <td><b>+0.3%</b><small>融資 +25 張 / 融券 -22 張</small></td>
+          <td><b>-2.32 pp</b><small>1000張 -2.29 pp</small></td>
+          <td><span class="positive">單月營收年增 +37.9%；累計營收年增 +32.3%；2026 Q3 累計 EPS 5.19</span><small class="risk">仍需觀察下一期財報延續性</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=4979" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 140.5</b><small>估值帶 94.67–225.1</small><small>現價 264.5 · 高於估值帶 · 距基準 -46.9%</small><small>2026 Q3 累計 EPS 5.19 → 年化 6.92</small><small>通信網路同業 P/E 13.68／20.30／32.53 · n=59 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.tpex.org.tw/openapi/v1/tpex_mainboard_peratio_analysis" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>偏空 -32.4</b><small>熱度 56 / 信心 43</small><small class="risk">法人布局、市場悲觀</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FZ0R2Q3BqRENwdk9RSkJ1Y3VPNllDYXJwS2hPY29Rd1RhcUl1WjVSVWl5NC1pS1FNWmpjZDdjbndJVDhrMHdBY3oxNUpsZVlfRlREblJ2eTBraWVPT3IzdmFENkw?oc=5" target="_blank" rel="noreferrer">盤中速報 - 華星光(4979)股價拉至漲停，漲停價264.5元，成交1,907張<small>TradingView · 12/17</small></a><a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LZGdPYUQ4YW41cGFYcmExZThEZUpsQjNDTzBOTnlVYTZJX3pzZFJDYzFSUkt0blJnM0l6RV9SeDRjVzktMmFfemxSSQ?oc=5" target="_blank" rel="noreferrer">盤中速報 - 華星光(4979)股價殺至跌停，跌停價241.0元，成交4,756張<small>鉅亨網 · 12/15</small></a></td>
+          <td class="news"><a href="https://www.ptt.cc/bbs/Stock/M.1797506832.A.BF1.html" target="_blank" rel="noreferrer">[情報] 2323 中環 賣聯亞、華星光 合計賠1.609億<small>PTT Stock · 12-17 · 0 留言</small></a></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=6182" target="_blank" rel="noreferrer"><strong>6182</strong> 合晶</a><small class="status status-wait">等待確認 · 64 分</small><small>籌碼有訊號，但價格尚未確認</small></td>
+          <td><b>+3.1</b><small>法人 +2,084 張 / 4 天</small></td>
+          <td><b class="status status-risk">未命中 · 55</b><small>法人籌碼偏多；法人買盤加速；買超具延續性；留意未站月線、中期均線未翻多</small></td>
+          <td><b>+5,365 張</b><small>近3日 +5,354 / 連續 +4 日</small></td>
+          <td><b>47.3</b><small>相對大盤 -3.2%</small></td>
+          <td><b>量比 0.63</b><small>確認分 -1.2</small><small class="risk">收盤跌破20日線；20日線低於60日線；近20日弱於大盤；成交量不足</small></td>
+          <td><b>-0.8%</b><small>融資 -238 張 / 融券 -91 張</small></td>
+          <td><b>-0.64 pp</b><small>1000張 -1.21 pp</small></td>
+          <td><span class="positive">單月營收年增 +29.3%；累計營收年增 +14.3%；2026 Q3 累計 EPS 0.18</span><small class="risk">2026 Q3 累計營益率 3.5%</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=6182" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 4.21</b><small>估值帶 2.90–6.74</small><small>現價 60.80 · 高於估值帶 · 距基準 -93.1%</small><small>2026 Q3 累計 EPS 0.18 → 年化 0.24</small><small>半導體同業 P/E 12.08／17.56／28.09 · n=153 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.tpex.org.tw/openapi/v1/tpex_mainboard_peratio_analysis" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>樣本不足 +0.0</b><small>熱度 28 / 信心 10</small><small class="risk">情緒樣本不足</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vcDAxWUtvR25FRDBwejllQzNwRlk3X3pWNEhvbmxESVZkQ0VqN20zRmFkb1RFYUk1ZWdIN0lNTVBLZnQ1MzIzTWViaEdpYkVaWnFkTnJnUkw?oc=5" target="_blank" rel="noreferrer">6182 合晶- 四舅舅起床了.準備帶四舅媽回140的家了嗎? - 股市爆料同學會<small>CMoney · 12/17</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=8021" target="_blank" rel="noreferrer"><strong>8021</strong> 尖點</a><small class="status status-wait">等待確認 · 65 分</small><small>籌碼有訊號，但價格尚未確認</small></td>
+          <td><b>+4.2</b><small>法人 +1,890 張 / 3 天</small></td>
+          <td><b class="status status-wait">接近 · 61</b><small>法人籌碼偏多；法人買盤加速；買超具延續性；留意未站月線、中期均線未翻多</small></td>
+          <td><b>+2,494 張</b><small>近3日 +2,092 / 連續 -1 日</small></td>
+          <td><b>44.4</b><small>相對大盤 -15.4%</small></td>
+          <td><b>量比 1.65</b><small>確認分 -1.0</small><small class="risk">收盤跌破20日線；20日線低於60日線；近20日弱於大盤</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>-4.51 pp</b><small>1000張 -1.33 pp</small></td>
+          <td><span class="positive">單月營收年增 +97.8%；累計營收年增 +82.8%；2026 Q3 累計 EPS 6.18</span><small class="risk">仍需觀察下一期財報延續性</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=8021" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 132.1</b><small>估值帶 102.3–178.1</small><small>現價 231.0 · 高於估值帶 · 距基準 -42.8%</small><small>2026 Q3 累計 EPS 6.18 → 年化 8.24</small><small>其他電子同業 P/E 12.41／16.03／21.61 · n=68 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.twse.com.tw/rwd/zh/afterTrading/BWIBBU_d?date=20261217&amp;selectType=ALL&amp;response=html" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>中性分歧 +0.0</b><small>熱度 39 / 信心 20</small><small class="risk">情籌混合</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yVVpOYlBGSDU2Mk1oZGF4SVh5WmNVMERUUVZvTzVzYmM5MXJOT0gwQ1BIeUdqQkNRaU51bUlIWEpmNklfdy1Qa0JHRmFLNHFQaTcyaHdOMWk?oc=5" target="_blank" rel="noreferrer">8021 尖點- 市場很公平，標準倒是不一定。 - 股市爆料同學會<small>CMoney · 12/17</small></a><a href="https://news.google.com/rss/articles/CBMiwwJBVV95cUxPeEtaMGdiZVRuTlZIZWRGUnpCNUs4TlFlek01amRiVDBacDFGUTM2emhtNGFHVXpUQ3p6dUx5TUhkQlJKOU4wbjJSdFB2eVZMYTMtdzIwdTRON2otQzRwU29iSlJNa1JHRWtJRlNtenktWm9lRUtBVy1lZWlQYUtObkpzU3ItdmkwR1lrSUpCelZpR0hZOXp2blhQeUZZV1JhVjFWbkNwODA3cHhkYkdmeGFTRDk0QmpqZ1lSSjgzR0U2ajU5NnlrSEtZSloxalVkVnFzdk9fY1RKVmFQa3l2M2ZwcWwxSFhsV3hIaHBLa29zaVdTUmhDbWpZV1RKZlFTYkxOM0pRdTctLUt2NmJaRGIydW1MdnVVZG5KU0JOUDNLZW1PeldSeHhUeUN2X3BvdVlZWDNFT0prNnNsdzRITEFjTQ?oc=5" target="_blank" rel="noreferrer">快訊／台股狂飆1274點回3萬8！31檔亮燈漲停 欣興、聯茂、尖點聯手反攻、台玻爆量4.7萬張<small>Yahoo股市 · 12/17</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=8039" target="_blank" rel="noreferrer"><strong>8039</strong> 台虹</a><small class="status status-wait">等待確認 · 66 分</small><small>先等基本面止穩</small></td>
+          <td><b>+4.9</b><small>法人 +2,624 張 / 3 天</small></td>
+          <td><b class="status status-risk">未命中 · 50</b><small>法人籌碼偏多；法人買盤加速；買超具延續性；留意未站月線、中期均線未翻多</small></td>
+          <td><b>+1,144 張</b><small>近3日 +2,097 / 連續 -1 日</small></td>
+          <td><b>47.3</b><small>相對大盤 -7.8%</small></td>
+          <td><b>量比 0.90</b><small>確認分 -0.9</small><small class="risk">收盤跌破20日線；20日線低於60日線；近20日弱於大盤</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>+0.23 pp</b><small>1000張 +0.14 pp</small></td>
+          <td><span class="positive">2026 Q3 累計 EPS 2.33</span><small class="risk">單月營收年增 -16.7%；累計營收年增 -5.9%；2026 Q3 累計營益率 6.3%</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=8039" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 61.30</b><small>估值帶 40.82–87.80</small><small>現價 140.0 · 高於估值帶 · 距基準 -56.2%</small><small>2026 Q3 累計 EPS 2.33 → 年化 3.11</small><small>電子零組件同業 P/E 13.14／19.73／28.26 · n=142 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.twse.com.tw/rwd/zh/afterTrading/BWIBBU_d?date=20261217&amp;selectType=ALL&amp;response=html" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>樣本不足 +0.0</b><small>熱度 0 / 信心 0</small><small class="risk">情緒樣本不足</small></td>
+          <td class="news"><span>近期沒有通過股票語境篩選的新聞</span></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=3189" target="_blank" rel="noreferrer"><strong>3189</strong> 景碩</a><small class="status status-wait">等待確認 · 62 分</small><small>籌碼有訊號，但價格尚未確認</small></td>
+          <td><b>+3.2</b><small>法人 +7,601 張 / 2 天</small></td>
+          <td><b class="status status-risk">未命中 · 56</b><small>法人籌碼偏多；法人買盤加速；量價健康；留意未站月線、中期均線未翻多</small></td>
+          <td><b>+1,122 張</b><small>近3日 +4,003 / 連續 -2 日</small></td>
+          <td><b>40.6</b><small>相對大盤 -14.1%</small></td>
+          <td><b>量比 0.96</b><small>確認分 -1.0</small><small class="risk">收盤跌破20日線；20日線低於60日線；近20日弱於大盤</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>-2.61 pp</b><small>1000張 -2.45 pp</small></td>
+          <td><span class="positive">單月營收年增 +55.4%；累計營收年增 +37.3%；2026 Q3 累計 EPS 8.38</span><small class="risk">仍需觀察下一期財報延續性</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=3189" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 193.5</b><small>估值帶 135.0–303.5</small><small>現價 446.5 · 高於估值帶 · 距基準 -56.7%</small><small>2026 Q3 累計 EPS 8.38 → 年化 11.17</small><small>半導體同業 P/E 12.08／17.32／27.16 · n=152 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.twse.com.tw/rwd/zh/afterTrading/BWIBBU_d?date=20261217&amp;selectType=ALL&amp;response=html" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>偏空 -29.7</b><small>熱度 46 / 信心 30</small><small class="risk">法人布局、市場悲觀</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMi0ANBVV95cUxOb2pDVm5od3hneGVUNFNldW1wRS1wMDdINHhJeTdITlFHellEN3ExWlNrOEtEbjJ2Tzk0SEZSdXFnbm9UU3VNd25OMVRGR0xubkZfS1IzM2VvdzZEV3hEd1h5U0VtWU53SjZMQXFQVnduWENsQ0JVWXAwX3BQSm8wQVJWVkxHRXFoSkE5bzFJaUstb1RTQ3BnSGs4QlV1YmlMVTd4dmdBZmtTVjk0dDBUSFl1R2loQlpsckZabXdEUFVtOGFzZjB4aWxPbGJod3N0eV9YUW5OWlEtYzd4cW1RSHZFTDdiQ1hDd3o2aFdTNkpUZ0sySTBPczZYM0x3ek5WWi1tOVB1Vi1pTUhWVUVxakI0dzNsOU8tWFB2N1dqZ1VVZGNPZzB4bGQtdmVqSXRSbWwyVEtPWjJObDZhSGh1cUcwWG1zWHRCVXpwZnZCdXZINmhvbzd0QWxvQ0ZNMk1IS0ZVeDZGVWVxVWhnVXVvZDdLSnFYQXo3UkRCVUNmdFpXZjhWb3k4NHJYc2dxSENYRTZsdW9UUmZBRnFiMXFySnp5T09pZDdtWERxQVFsMDRDd3VzZEVnbElPc290N3VTUHdFUzFfYm51U0ZoR1hQTQ?oc=5" target="_blank" rel="noreferrer">有錢也買不到！半導體類股紅通通 景碩、創見漲停「逾萬張排隊搶買」<small>Yahoo股市 · 12/17</small></a><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FOTAweXBNSGF1WlVfcDM5Qnc4Q0NXdGprUVRfZXhSOWZsNk9QRnVFLS1UdDNCb2dXVjNmbkp2ZERjUE1fRHV6WktaU2NUbkc4dVRlQkV3?oc=5" target="_blank" rel="noreferrer">午盤精選／欣興、景碩雙漲停 載板三雄近五日外資買3.4萬張、投信賣2.7萬張<small>優分析 UAnalyze · 12/17</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=3374" target="_blank" rel="noreferrer"><strong>3374</strong> 精材</a><small class="status status-wait">等待確認 · 62 分</small><small>籌碼有訊號，但價格尚未確認</small></td>
+          <td><b>+5.0</b><small>法人 +6,965 張 / 4 天</small></td>
+          <td><b class="status status-risk">未命中 · 51</b><small>法人籌碼偏多；法人買盤加速；買超具延續性；留意未站月線、中期均線未翻多</small></td>
+          <td><b>+2,326 張</b><small>近3日 +4,896 / 連續 -1 日</small></td>
+          <td><b>40.7</b><small>相對大盤 -21.0%</small></td>
+          <td><b>量比 0.42</b><small>確認分 -1.8</small><small class="risk">收盤跌破20日線；20日線低於60日線；近20日弱於大盤；成交量不足</small></td>
+          <td><b>-4.9%</b><small>融資 -695 張 / 融券 -138 張</small></td>
+          <td><b>-7.99 pp</b><small>1000張 -7.84 pp</small></td>
+          <td><span class="positive">單月營收年增 +31.1%；累計營收年增 +32.2%；2026 Q3 累計 EPS 5.12</span><small class="risk">仍需觀察下一期財報延續性</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=3374" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 118.2</b><small>估值帶 82.47–185.4</small><small>現價 279.0 · 高於估值帶 · 距基準 -57.6%</small><small>2026 Q3 累計 EPS 5.12 → 年化 6.83</small><small>半導體同業 P/E 12.08／17.32／27.16 · n=152 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.tpex.org.tw/openapi/v1/tpex_mainboard_peratio_analysis" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>樣本不足 +0.0</b><small>熱度 0 / 信心 0</small><small class="risk">情緒樣本不足</small></td>
+          <td class="news"><span>近期沒有通過股票語境篩選的新聞</span></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=2357" target="_blank" rel="noreferrer"><strong>2357</strong> 華碩</a><small class="status status-wait">等待確認 · 56 分</small><small>籌碼有訊號，但價格尚未確認</small></td>
+          <td><b>+3.1</b><small>法人 +2,186 張 / 5 天</small></td>
+          <td><b class="status status-risk">未命中 · 51</b><small>法人籌碼偏多；法人買盤加速；買超具延續性；留意未站月線、中期均線未翻多</small></td>
+          <td><b>+539 張</b><small>近3日 +1,336 / 連續 +5 日</small></td>
+          <td><b>41.5</b><small>相對大盤 -4.7%</small></td>
+          <td><b>量比 0.63</b><small>確認分 -2.6</small><small class="risk">收盤跌破20日線；20日線低於60日線；近20日弱於大盤；成交量不足</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>-0.29 pp</b><small>1000張 -0.53 pp</small></td>
+          <td><span class="positive">單月營收年增 +43.6%；累計營收年增 +41.4%；2026 Q3 累計 EPS 67.96</span><small class="risk">2026 Q3 累計營益率 7.6%</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=2357" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 1,275</b><small>估值帶 953.2–1,829</small><small>現價 759.0 · 低於估值帶 · 距基準 +68.0%</small><small>2026 Q3 累計 EPS 67.96 → 年化 90.61</small><small>電腦及週邊同業 P/E 10.52／14.07／20.19 · n=84 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.twse.com.tw/rwd/zh/afterTrading/BWIBBU_d?date=20261217&amp;selectType=ALL&amp;response=html" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>偏多 +29.7</b><small>熱度 46 / 信心 30</small><small class="risk">情籌共振</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR2ZBdXVwclh6TVY5NGd3QWxOS014bC05N3laVm4ybVhiaDMxY01SaU44dWtyT19nUTh6ZGdDMHBtTG00ZzBSbDR3MjBfVHdRdWYwYlMxMEFCMjQyRkZ6eTRzaUpPV2RWbXd4a0hEdGUwYjJ6ZldtbkdtUl9OSkhyYXhRLUstSVRH?oc=5" target="_blank" rel="noreferrer">《投信買超9-6》東鋼(402)、零壹(400)、華碩(390)<small>富聯網 · 12/17</small></a><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0LXFDNHJiX1ZDY1dxbzc2NUVWZEVwRVBPa2Q4T0tpRHBEOVVJM3IzYzJfX0E5Q2pDblY3dkt0MXRpUE1fQThDSmhiMTcybzVJeXlWTWhtYkMtQVRGMUFxQ2xDOTBXdw?oc=5" target="_blank" rel="noreferrer">【華碩電腦FY2026 Q3 法說會】營收2,588億元年增36%、EPS 29.1元華碩挺過記憶體漲價300%～500% 但預警2027年PC市場年減10%～15%<small>BigGo 財經 · 12/17</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=3163" target="_blank" rel="noreferrer"><strong>3163</strong> 波若威</a><small class="status status-wait">等待確認 · 63 分</small><small>籌碼有訊號，但價格尚未確認</small></td>
+          <td><b>+5.3</b><small>法人 +1,403 張 / 4 天</small></td>
+          <td><b class="status status-risk">未命中 · 55</b><small>法人籌碼偏多；法人買盤加速；買超具延續性；留意未站月線、中期均線未翻多</small></td>
+          <td><b>+421 張</b><small>近3日 +900 / 連續 +4 日</small></td>
+          <td><b>49.6</b><small>相對大盤 -6.7%</small></td>
+          <td><b>量比 0.49</b><small>確認分 -1.4</small><small class="risk">收盤跌破20日線；20日線低於60日線；近20日弱於大盤；成交量不足</small></td>
+          <td><b>-4.3%</b><small>融資 -251 張 / 融券 -32 張</small></td>
+          <td><b>-5.17 pp</b><small>1000張 -6.48 pp</small></td>
+          <td><span class="positive">單月營收年增 +45.8%；累計營收年增 +21.1%；2026 Q3 累計 EPS 4.92</span><small class="risk">2026 Q3 累計營益率 3.1%</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=3163" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 129.5</b><small>估值帶 89.22–203.5</small><small>現價 353.0 · 高於估值帶 · 距基準 -63.3%</small><small>2026 Q3 累計 EPS 4.92 → 年化 6.56</small><small>通信網路同業 P/E 13.60／19.74／31.02 · n=58 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.tpex.org.tw/openapi/v1/tpex_mainboard_peratio_analysis" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>中性分歧 +0.0</b><small>熱度 39 / 信心 20</small><small class="risk">情籌混合</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxQMkVjcW5ZNnFERG41czhsU0RrYW1jSXB3WnZHRHZzZDhES2FyUmJWR2Qza3d5RzdKSGlMSjNadkdza1BJMHloaHRYdm5XS3l2aHM1NXRzU2pGZFJ1RW5iTF8xVUNBYkZ4czd3b0txak1qNkJKZDNxbzB0bkNQbUc4ci15dnVtMlBlYngwdlRB?oc=5" target="_blank" rel="noreferrer">【10:36 即時新聞】波若威(3163)攻上漲停，光通訊題材點火股價<small>CMoney投資網誌 · 12/17</small></a><a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMmZNZnlBTFJzSUxNc3RyaGlydUJSc0hmdjU4MThDYXIwZVVMRDk3Z3hxdllDSFBfWnB6WDRsTU9acnlxWnhTcmNSZ2tNT0czcGN1SXFHSEVTUENzTmRrUm9pWm9JY1UyUHo2X3pHbllyOVhhYnhmT3AyVEFJSUJrS1M2VDEwRzZZ?oc=5" target="_blank" rel="noreferrer">《熱門族群》光通訊大復活！聯亞、波若威、光聖等7檔齊飆漲停<small>富聯網 · 12/17</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=0052" target="_blank" rel="noreferrer"><strong>0052</strong> 富邦科技</a><small class="status status-wait">等待確認 · 57 分</small><small>籌碼有訊號，但價格尚未確認</small></td>
+          <td><b>+5.0</b><small>法人 +47,506 張 / 4 天</small></td>
+          <td><b class="status status-wait">接近 · 60</b><small>法人籌碼偏多；買超具延續性；相對大盤偏強；留意未站月線、中期均線未翻多</small></td>
+          <td><b>-13,151 張</b><small>近3日 +17,308 / 連續 +2 日</small></td>
+          <td><b>47.0</b><small>相對大盤 +1.1%</small></td>
+          <td><b>量比 0.92</b><small>確認分 -2.7</small><small class="risk">收盤跌破20日線；20日線低於60日線；法人買盤減速</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>-0.27 pp</b><small>1000張 -0.16 pp</small></td>
+          <td><span class="positive">尚無明確成長訊號</span><small class="risk">仍需觀察下一期財報延續性</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=0052" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>不適用</b><small>最新財報缺少可年化 EPS</small></td>
+          <td><b>樣本不足 +0.0</b><small>熱度 0 / 信心 0</small><small class="risk">情緒樣本不足</small></td>
+          <td class="news"><span>近期沒有通過股票語境篩選的新聞</span></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=8046" target="_blank" rel="noreferrer"><strong>8046</strong> 南電</a><small class="status status-wait">等待確認 · 54 分</small><small>籌碼有訊號，但價格尚未確認</small></td>
+          <td><b>+3.3</b><small>法人 +3,590 張 / 4 天</small></td>
+          <td><b class="status status-risk">未命中 · 45</b><small>法人籌碼偏多；法人買盤加速；買超具延續性；留意未站月線、中期均線未翻多</small></td>
+          <td><b>+786 張</b><small>近3日 +1,245 / 連續 -1 日</small></td>
+          <td><b>34.2</b><small>相對大盤 -22.4%</small></td>
+          <td><b>量比 0.30</b><small>確認分 -2.8</small><small class="risk">收盤跌破20日線；20日線低於60日線；近20日弱於大盤；成交量不足</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>-2.39 pp</b><small>1000張 -2.32 pp</small></td>
+          <td><span class="positive">單月營收年增 +89.2%；累計營收年增 +49.3%；2026 Q3 累計 EPS 10.63</span><small class="risk">仍需觀察下一期財報延續性</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=8046" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 279.6</b><small>估值帶 186.2–400.5</small><small>現價 539.0 · 高於估值帶 · 距基準 -48.1%</small><small>2026 Q3 累計 EPS 10.63 → 年化 14.17</small><small>電子零組件同業 P/E 13.14／19.73／28.26 · n=142 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.twse.com.tw/rwd/zh/afterTrading/BWIBBU_d?date=20261217&amp;selectType=ALL&amp;response=html" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>中性分歧 +0.0</b><small>熱度 46 / 信心 30</small><small class="risk">情籌混合</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE1PN041ZV9iY1lyekZhUlRUT2hRUmJ5OTgtTENUUC1maHJVVDZORjBQc3cyWF9zankzLTBwdTdkLS1EZHJtdG5lVFY3TTcwSHgweGpSM2ZMVk5QSnpVOVp4cWxqVDE3TV9BRHc?oc=5" target="_blank" rel="noreferrer">AI利多滿出來！欣興、景碩、臻鼎、南電、健鼎…PCB誰還能漲翻倍？2家投顧喊買它- 上市櫃<small>旺得富理財網 · 12/17</small></a><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QNEhPMzFqbjRsejNZREZsNmY5S3pRVzl6d1R6ZTZrWDJNbmVEOEhjeEdXWjlKdTMzQVVuR0ZrYURCdTZadE16U3lVVjItRThkRS1NNTdyT1Y?oc=5" target="_blank" rel="noreferrer">8046 南電- 【12/17 產業即時新聞】ABF載板族群強勢飆漲9.03%，AI高階需求引爆法人資金回補- 股市爆料同學會<small>CMoney · 12/17</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr></tbody></table></div>
+      </section>
+    
+      <section class="band" id="good_high_rsi">
+        <div class="section-head"><div><span class="eyebrow">02</span><h2>籌碼好 / RSI高</h2></div><p>趨勢強但不追價，等待量縮、RSI降溫或回測支撐。</p></div>
+        
+    <div class="table-wrap"><table>
+      <thead><tr><th>股票 / 確認狀態</th><th>每日法人分</th><th>浦男式近似</th><th>法人加速度</th><th>RSI / 相對強弱</th><th>量價確認</th><th>融資融券</th><th>每週集保確認</th><th>基本面</th><th>EPS × 同業 P/E 估值</th><th>情緒 / 情籌</th><th>近期消息</th><th>論壇討論</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=1477" target="_blank" rel="noreferrer"><strong>1477</strong> 聚陽</a><small class="status status-wait">等待拉回 · 100 分</small><small>等拉回，不追價</small></td>
+          <td><b>+4.4</b><small>法人 +2,107 張 / 3 天</small></td>
+          <td><b class="status status-ready">命中 · 96</b><small>站上月線；中期均線偏多；法人籌碼偏多；留意動能位置非最佳</small></td>
+          <td><b>+1,652 張</b><small>近3日 +1,988 / 連續 +2 日</small></td>
+          <td><b>77.8</b><small>相對大盤 +33.2%</small></td>
+          <td><b>量比 1.59</b><small>確認分 +6.5</small><small class="risk">價格、量能與籌碼未見明顯弱項</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>+6.69 pp</b><small>1000張 +4.63 pp</small></td>
+          <td><span class="positive">單月營收年增 +15.8%；累計營收年增 +2.5%；2026 Q3 累計 EPS 11.62</span><small class="risk">仍需觀察下一期財報延續性</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=1477" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 198.9</b><small>估值帶 135.1–319.0</small><small>現價 297.5 · 估值帶內 · 距基準 -33.1%</small><small>2026 Q3 累計 EPS 11.62 → 年化 15.49</small><small>紡織纖維同業 P/E 8.72／12.84／20.59 · n=31 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.twse.com.tw/rwd/zh/afterTrading/BWIBBU_d?date=20261217&amp;selectType=ALL&amp;response=html" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>樣本不足 +9.9</b><small>熱度 28 / 信心 10</small><small class="risk">情緒樣本不足</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxQd2RXSFpvMHMxcXFOYWJvVDJpVnNOeWQtM0FkQ0tWQ0dZcUtiUW9aNkNvSjV3Vk9xVG95RWxCQjRpRHE1YVVseDVyWFBMeE5najg1WFB5UllwQUVZSERfb0UtTll4TTVzYkpVLTRXSDYwMlZseXY2ZkctcUthZjBuUjZVUThISjhfR2FnTnh1VkU?oc=5" target="_blank" rel="noreferrer">【即時新聞】聚陽11月營收年月雙增，獲三大法人12月買超逾千張力挺<small>CMoney投資網誌 · 12/15</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=6245" target="_blank" rel="noreferrer"><strong>6245</strong> 立端</a><small class="status status-wait">等待拉回 · 100 分</small><small>等拉回，不追價</small></td>
+          <td><b>+4.5</b><small>法人 +1,249 張 / 4 天</small></td>
+          <td><b class="status status-wait">接近 · 85</b><small>站上月線；中期均線偏多；法人籌碼偏多；留意量能尚未確認、RSI過熱</small></td>
+          <td><b>+994 張</b><small>近3日 +1,083 / 連續 +3 日</small></td>
+          <td><b>84.8</b><small>相對大盤 +61.6%</small></td>
+          <td><b>量比 0.73</b><small>確認分 +5.8</small><small class="risk">價格、量能與籌碼未見明顯弱項</small></td>
+          <td><b>-1.2%</b><small>融資 -112 張 / 融券 -43 張</small></td>
+          <td><b>+5.86 pp</b><small>1000張 +7.45 pp</small></td>
+          <td><span class="positive">單月營收年增 +67.4%；累計營收年增 +22.9%；2026 Q3 累計 EPS 3.60</span><small class="risk">仍需觀察下一期財報延續性</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=6245" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 97.44</b><small>估值帶 65.66–173.5</small><small>現價 128.0 · 估值帶內 · 距基準 -23.9%</small><small>2026 Q3 累計 EPS 3.60 → 年化 4.80</small><small>通信網路同業 P/E 13.68／20.30／36.14 · n=59 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.tpex.org.tw/openapi/v1/tpex_mainboard_peratio_analysis" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>偏多 +29.7</b><small>熱度 46 / 信心 30</small><small class="risk">情籌共振</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQTdUa0pUM0pEdnVIQ3lzRTd5dFdhZGd6STVLV0s3RGZ4N2xPSDZUNEdCYWs4Y1hyc2tILUJoSGR5TU9RUDNLZGlSY3RLeDRvdTZBa1FHNHFtMElnNjF2NnJnakQ1SUFLdlh0dDNLOTR0YThnYnlPUktma3Z5c24yLVROQm5CV19Z?oc=5" target="_blank" rel="noreferrer">《法人機構上櫃買超前20名2-2》新漢(912)、立端(860)<small>富聯網 · 12/17</small></a><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxOaEFtSDFHTFJXTU95WjNwVDRNd0RGUFVTamRZLXJYU2N4VEJsQXVkeUNWcVBjUUpWMmRCSk9hb2dsTVpOc0JrVmR5S2dHM2pOTzdtaVZIRlhlc1ZKNklRN1p1cC1nc1FiTVZtVkNXU0ZuX1FKbXZxcE5pN3ZaX1I0cnJZS3phUWtYQUxhOEVqSzJEZw?oc=5" target="_blank" rel="noreferrer">立端今年營收拚歷史次高、EPS估回5元以上- 新聞<small>MoneyDJ · 12/14</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=5258" target="_blank" rel="noreferrer"><strong>5258</strong> 虹堡</a><small class="status status-wait">等待拉回 · 100 分</small><small>等拉回，不追價</small></td>
+          <td><b>+5.3</b><small>法人 +1,770 張 / 4 天</small></td>
+          <td><b class="status status-wait">接近 · 81</b><small>站上月線；中期均線偏多；法人籌碼偏多；留意量能異常、動能位置非最佳</small></td>
+          <td><b>+701 張</b><small>近3日 +1,301 / 連續 +4 日</small></td>
+          <td><b>76.0</b><small>相對大盤 +41.2%</small></td>
+          <td><b>量比 4.23</b><small>確認分 +5.3</small><small class="risk">流動性偏低</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>+1.24 pp</b><small>1000張 +0.99 pp</small></td>
+          <td><span class="positive">單月營收年增 +18.6%；累計營收年增 +13.4%；2026 Q3 累計 EPS 1.86</span><small class="risk">2026 Q3 累計營益率 5.9%</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=5258" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 34.89</b><small>估值帶 25.59–50.07</small><small>現價 51.80 · 高於估值帶 · 距基準 -32.6%</small><small>2026 Q3 累計 EPS 1.86 → 年化 2.48</small><small>電腦及週邊同業 P/E 10.32／14.07／20.19 · n=84 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.twse.com.tw/rwd/zh/afterTrading/BWIBBU_d?date=20261217&amp;selectType=ALL&amp;response=html" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>樣本不足 +0.0</b><small>熱度 28 / 信心 10</small><small class="risk">情緒樣本不足</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxQWkF2TEl0LVRZTVAxTnhjSjdOX2tqNWpJUks4enFBQkdsbjFVNHNmenZBa0hPajNoOFJTNjJDeEl0MlRhVnNrc1Q3Wmw3dU90X3RKdjNuQmVDYUJ3dG9nbDBFeTdSQlBXdFlhaGxJQjJwVmlLOG1pdV9Eb0c4NHZVS1FBb2FHa0s4aUFxZEtn?oc=5" target="_blank" rel="noreferrer">【10:10 即時新聞】虹堡(5258)亮燈漲停，買盤聚焦歐洲與AI支付題材<small>CMoney投資網誌 · 12/17</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=1795" target="_blank" rel="noreferrer"><strong>1795</strong> 美時</a><small class="status status-wait">等待拉回 · 100 分</small><small>等拉回，不追價</small></td>
+          <td><b>+6.0</b><small>法人 +5,162 張 / 5 天</small></td>
+          <td><b class="status status-wait">接近 · 75</b><small>站上月線；法人籌碼偏多；法人買盤加速；留意中期均線未翻多、量能尚未確認</small></td>
+          <td><b>+3,874 張</b><small>近3日 +4,300 / 連續 +5 日</small></td>
+          <td><b>83.5</b><small>相對大盤 +51.1%</small></td>
+          <td><b>量比 2.78</b><small>確認分 +5.8</small><small class="risk">20日線低於60日線</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>+0.00 pp</b><small>1000張 -0.07 pp</small></td>
+          <td><span class="positive">單月營收年增 +184.9%；累計營收年增 +65.9%；2026 Q3 累計 EPS 4.18</span><small class="risk">仍需觀察下一期財報延續性</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=1795" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 76.24</b><small>估值帶 59.24–99.65</small><small>現價 168.0 · 高於估值帶 · 距基準 -54.6%</small><small>2026 Q3 累計 EPS 4.18 → 年化 5.57</small><small>生技醫療同業 P/E 10.63／13.68／17.88 · n=84 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.twse.com.tw/rwd/zh/afterTrading/BWIBBU_d?date=20261217&amp;selectType=ALL&amp;response=html" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>偏多 +29.7</b><small>熱度 46 / 信心 30</small><small class="risk">情籌共振</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMikgNBVV95cUxNbGZZcmRzOTJsOFZ4YUl0allhcGkyS05BM0xZOG8yZEN3TDZkQWw2LTJ0S2VvR3pfLThlWVgtTkJxZTBYWTBHZjNMMkVWMGZyblRYelFoNFk3aGRKc2hiak8ybERhSmRDNkswVXJhZ3pPcmE5eWl0WDVDN3pJaTktRlNzVW1yMzZlOHFQM0hlZkFueVdPOWpIYm9UY0NCQ3R3X29XcHlvNVN4VWdjTkxmSjBnLUMxb0ZyRDZKNWxjSDBQY1ByNy1uM3VfTG1FVGdLaHVSbmlMbzd6WW9pUWhTV3RhVl9yNXpiR0dTVndxZmRDbDg2VFMxSWlNdjRxTXlLUlJDT0xKd1ZncVFwckt3RkZnYXBsalFSUXNwSXEwMU1OYUVnb1ZPODhOZmp4Y1lPRHNKdEdwaWxTMnR0MTlJa0FrMUJFbzRULWhWUjVZeTE0aWRpb0VmTm5DLVZ1XzN3UEtJSmd5cjFmWjhJdWdOZDhtaFg4cEgyTEtjNWVoYW5MN1NHejAtc0k3a0ZiUHNpTFE?oc=5" target="_blank" rel="noreferrer">【快訊／台股3檔「抓去關」新名單 美時明起處置到12／24】
+股東注意。  （#起啵）<small>Facebook · 12/17</small></a><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qdmpwekJEbk1wRGVXYkg0ZnUxZGduQ2JadHk0dFBhNFRua0NpeDhkc1BSeVZlUmV4MkZfeVZKdmZrbUQxQ2tkcFE4N2FYeVZaS3fSAVBBVV95cUxOODd0ZV9iLUdIV0xmRXF3V3F2d2huOE9sTGY0VWlUTWRwVGJFRnE3aVJOUVd3QlNVMHpmUlh0Y0RnRnJJQk1sSGhYc2thWmRHaQ?oc=5" target="_blank" rel="noreferrer">快訊／台股3檔「抓去關」新名單　美時明起處置到12／24<small>ETtoday財經雲 · 12/17</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=8234" target="_blank" rel="noreferrer"><strong>8234</strong> 新漢</a><small class="status status-wait">等待拉回 · 100 分</small><small>等拉回，不追價</small></td>
+          <td><b>+5.3</b><small>法人 +2,131 張 / 4 天</small></td>
+          <td><b class="status status-wait">接近 · 80</b><small>站上月線；法人籌碼偏多；法人買盤加速；留意中期均線未翻多、RSI過熱</small></td>
+          <td><b>+2,577 張</b><small>近3日 +2,369 / 連續 +3 日</small></td>
+          <td><b>81.7</b><small>相對大盤 +64.3%</small></td>
+          <td><b>量比 1.93</b><small>確認分 +7.1</small><small class="risk">20日線低於60日線</small></td>
+          <td><b>-10.8%</b><small>融資 -406 張 / 融券 -78 張</small></td>
+          <td><b>+0.61 pp</b><small>1000張 -0.30 pp</small></td>
+          <td><span class="positive">單月營收年增 +95.5%；累計營收年增 +20.0%；2026 Q3 累計 EPS 0.58</span><small class="risk">2026 Q3 累計營益率 2.1%</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=8234" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 10.81</b><small>估值帶 7.84–14.84</small><small>現價 71.30 · 高於估值帶 · 距基準 -84.8%</small><small>2026 Q3 累計 EPS 0.58 → 年化 0.77</small><small>電腦及週邊同業 P/E 10.14／13.98／19.19 · n=82 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.tpex.org.tw/openapi/v1/tpex_mainboard_peratio_analysis" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>偏多 +29.7</b><small>熱度 46 / 信心 30</small><small class="risk">情籌共振</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxOTmk4cXF3OUk1ZmlFUUQyMlVYaExGUkhJcHIwYUc0SHNvTUdSOHlyMDFveTIzYWttNk05Z0pUaENueXVOSm1sOXN4enk3VXNVUlFUWWozZENLQXdBeG1ZVXBGaWJLbEVTQ3dMMkx3Rkl1Uk1HUDg0Y1AwQUdIUWU5dHFkUVhTZFFCNzg5XzFn?oc=5" target="_blank" rel="noreferrer">【13:20 即時新聞】新漢(8234)強攻漲停附近，機器人概念成盤中焦點<small>CMoney投資網誌 · 12/17</small></a><a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQTdUa0pUM0pEdnVIQ3lzRTd5dFdhZGd6STVLV0s3RGZ4N2xPSDZUNEdCYWs4Y1hyc2tILUJoSGR5TU9RUDNLZGlSY3RLeDRvdTZBa1FHNHFtMElnNjF2NnJnakQ1SUFLdlh0dDNLOTR0YThnYnlPUktma3Z5c24yLVROQm5CV19Z?oc=5" target="_blank" rel="noreferrer">《法人機構上櫃買超前20名2-2》新漢(912)、立端(860)<small>富聯網 · 12/17</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=5490" target="_blank" rel="noreferrer"><strong>5490</strong> 同亨</a><small class="status status-wait">等待拉回 · 94 分</small><small>等拉回，不追價</small></td>
+          <td><b>+6.2</b><small>法人 +1,274 張 / 5 天</small></td>
+          <td><b class="status status-wait">接近 · 78</b><small>站上月線；中期均線偏多；法人籌碼偏多；留意法人買盤未加速、量能尚未確認</small></td>
+          <td><b>-156 張</b><small>近3日 +737 / 連續 +8 日</small></td>
+          <td><b>90.3</b><small>相對大盤 +92.9%</small></td>
+          <td><b>量比 0.70</b><small>確認分 +1.1</small><small class="risk">法人買盤減速；融資單日增幅偏高</small></td>
+          <td><b>+10.1%</b><small>融資 +442 張 / 融券 -140 張</small></td>
+          <td><b>+3.49 pp</b><small>1000張 +2.42 pp</small></td>
+          <td><span class="positive">單月營收年增 +57.0%；累計營收年增 +16.9%；2026 Q3 累計 EPS 2.36</span><small class="risk">仍需觀察下一期財報延續性</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=5490" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 44.18</b><small>估值帶 32.47–63.53</small><small>現價 48.40 · 估值帶內 · 距基準 -8.7%</small><small>2026 Q3 累計 EPS 2.36 → 年化 3.15</small><small>電腦及週邊同業 P/E 10.32／14.04／20.19 · n=84 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.tpex.org.tw/openapi/v1/tpex_mainboard_peratio_analysis" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>中性分歧 +0.0</b><small>熱度 46 / 信心 30</small><small class="risk">情籌混合</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLTEFNNUxQdWVEeG9ZU2N4S1p3a2E2N3Y0eUtDYTBTMFp1ZGRnXzBUdXdCSGVxQ0E1WTNMdTV0NVFUdkU4YzdTSkE0V3BYeDI1TklDLXJxRkM?oc=5" target="_blank" rel="noreferrer">TWA00 加權指數- 同亨:12/16 法說會(銷售美國77% 營運展望PQC) - 股市爆料同學會<small>CMoney · 12/17</small></a><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxOa1hpcGxoYm1iM3RGY1hWNk9HX0xNck5QeW5TZm9rY1RCVDNpREhXVmNEam4xTm5MYkpKbElXTFlfSEFhUVQwVUJYQkR2MTJnNzdTTXhhSnpxeU9QTk05V2VYU0ZKM3VzMGJha05MeW40UjVCQjdVN2tMYjZ0cDBTQXZtUWstUEZDMW5VZDVR?oc=5" target="_blank" rel="noreferrer">【10:02 即時新聞】同亨(5490)亮燈漲停，PQC資安支付題材吸睛<small>CMoney投資網誌 · 12/17</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=4105" target="_blank" rel="noreferrer"><strong>4105</strong> 東洋</a><small class="status status-wait">等待拉回 · 96 分</small><small>等拉回，不追價</small></td>
+          <td><b>+6.0</b><small>法人 +2,860 張 / 5 天</small></td>
+          <td><b class="status status-wait">接近 · 83</b><small>站上月線；中期均線偏多；法人籌碼偏多；留意法人買盤未加速、RSI過熱</small></td>
+          <td><b>-1,137 張</b><small>近3日 +1,164 / 連續 +7 日</small></td>
+          <td><b>82.9</b><small>相對大盤 +11.0%</small></td>
+          <td><b>量比 2.03</b><small>確認分 +2.5</small><small class="risk">法人買盤減速</small></td>
+          <td><b>-0.5%</b><small>融資 -4 張 / 融券 -1 張</small></td>
+          <td><b>+0.76 pp</b><small>1000張 -1.05 pp</small></td>
+          <td><span class="positive">單月營收年增 +13.7%；累計營收年增 +10.6%；2026 Q3 累計 EPS 5.45</span><small class="risk">仍需觀察下一期財報延續性</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=4105" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 100.6</b><small>估值帶 77.25–134.9</small><small>現價 89.10 · 估值帶內 · 距基準 +12.9%</small><small>2026 Q3 累計 EPS 5.45 → 年化 7.27</small><small>生技醫療同業 P/E 10.63／13.84／18.57 · n=84 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.tpex.org.tw/openapi/v1/tpex_mainboard_peratio_analysis" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>偏多 +29.7</b><small>熱度 46 / 信心 30</small><small class="risk">情籌共振</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE9GMC01OWwwNzVhMEgycmVuemFFY2hCbUszcDh3Nm41MjRrZnl6MkFldHQ3NkNMQlRITkxBZHBySWlRbml3LTcyNGtXR0kxa0pDQWtfQjlsakhEWGZsdHhxVDFMb1RqRC05Z05UUTF3?oc=5" target="_blank" rel="noreferrer">《12/14日法人買超》外資買超前三名：東洋(1362張)、台肥(738張)、浩鼎(633張)<small>生技投資第一站-Genet觀點 · 12/15</small></a><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxNcVZlVVNOVUhtbDJ1QnhJQWdZVFFlRW5kNU5lQ0J0WmpfenJiNXZ3ZlhCdWNIOG9HZFNPcXU2ZVh0V1VLT3VXNFpJSGVscUpGVS1wUGNpMkdueDUwVGxLVUJRTHVlelhPQ0tTNmViWk9qOVI2MGVwNGJ5N0x5bVU3QWwxZXpMdWN2Nk1GcjZNRlpFdw?oc=5" target="_blank" rel="noreferrer">東洋隱含現金殖利率可期，明年獲利拚增2位數續創高- 新聞<small>MoneyDJ · 12/14</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=3529" target="_blank" rel="noreferrer"><strong>3529</strong> 力旺</a><small class="status status-wait">等待拉回 · 91 分</small><small>等拉回，不追價</small></td>
+          <td><b>+5.0</b><small>法人 +1,216 張 / 4 天</small></td>
+          <td><b class="status status-wait">接近 · 74</b><small>站上月線；法人籌碼偏多；買超具延續性；留意中期均線未翻多、法人買盤未加速</small></td>
+          <td><b>-847 張</b><small>近3日 +468 / 連續 -1 日</small></td>
+          <td><b>74.4</b><small>相對大盤 +61.3%</small></td>
+          <td><b>量比 0.70</b><small>確認分 +2.4</small><small class="risk">20日線低於60日線；法人買盤減速</small></td>
+          <td><b>-5.7%</b><small>融資 -58 張 / 融券 -36 張</small></td>
+          <td><b>-1.14 pp</b><small>1000張 +2.78 pp</small></td>
+          <td><span class="positive">單月營收年增 +9.7%；累計營收年增 +19.6%；2026 Q3 累計 EPS 24.30</span><small class="risk">仍需觀察下一期財報延續性</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=3529" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 568.9</b><small>估值帶 391.4–910.1</small><small>現價 3,210 · 高於估值帶 · 距基準 -82.3%</small><small>2026 Q3 累計 EPS 24.30 → 年化 32.40</small><small>半導體同業 P/E 12.08／17.56／28.09 · n=153 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.tpex.org.tw/openapi/v1/tpex_mainboard_peratio_analysis" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>偏多 +29.7</b><small>熱度 46 / 信心 30</small><small class="risk">情籌共振</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMioARBVV95cUxOV2VDRXpCcVlPYUtTMmw2aW9OeHotemRMYkR3amQtRHZlcXg1R25qUGJwM0ZzY1NiUUM0WGtpaFJtcFJkRUpWdWlzb1BvVmhPMTFKNkhpYXk2VlNXTjI5WXJVdzFZTFVTX1FqWXVTWHN5ZENuVFhEVm1fWnptZ0lONHVOQ3dfWXpEV3ZzNzEyYUpQVjlQdmdSTkF2OEZLSGRzcFVYM29iTDhCY1ZtX29GSHNPc2RTZUExbnBpeHR4V1ZraXpURVFkbkI3X1ZzS21UM2xXaGNjMjhyT3NsMWVndUVQYXdWcFgwMEctc1p5LVZTTmpSUEtYNGhsUXkyb2hzVGdYSS1IcVhYN0xOeE1IcW5OcXYxSnpqWTFiZmlUQ3EyNEtOQWk3RnM3ODlUQ3Q3MVNQUWpIcVl3MkxWWEl5RW9GdGVudkhFem41STNKLTNIcW9heGtNNndjTzR2ZnluNTRjRW9xZWExazFLMXQ5ZnhxUUFzSU82b2M3d1NKX0lER2kzVHhJNWpvbTNJU1QzRWdBVGxadnFBRFlvWlZUNDhwOEluLWkwQUNIc1o0V0h3XzZFWkFnTUlyY2lMckRDb3Q3OERVS21PeklKbFZZNHQwQVlhQ3AwMTJnQVF0b2tNX1hiVGdRUDlQWjc5WVBBc0JzeUhQOU5xVk1RYzRGbnpBWE5uRXlsV2ZVUTFHZmhiTkpmMGhqUmhDblEtTGpn?oc=5" target="_blank" rel="noreferrer">力旺（3529）做什麼？搭 PQC 後量子密碼學題材，股價 4 度攻上漲停！矽智財龍頭成長動能全解析｜豐雲學堂2026 年 12 月<small>永豐金證券 · 12/15</small></a><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QODBBMWxuZWdPajdkYUliUXZfV0ZfRXdRX3VZSUNFaUgzUmN4NENIdmNZbGVhSWhOamhYeUR3NmN4b2xNcjg2ak44WE43djgxdkxobmhMR1MzS1Rndk5YQk9MaFk?oc=5" target="_blank" rel="noreferrer">盤中速報 - 力旺(3529)股價拉至漲停，漲停價3535.0元，成交1,061張<small>TradingView · 12/16</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=8926" target="_blank" rel="noreferrer"><strong>8926</strong> 台汽電</a><small class="status status-wait">等待拉回 · 100 分</small><small>等拉回，不追價</small></td>
+          <td><b>+4.4</b><small>法人 +5,048 張 / 5 天</small></td>
+          <td><b class="status status-wait">接近 · 70</b><small>站上月線；法人籌碼偏多；法人買盤加速；留意中期均線未翻多、量能異常</small></td>
+          <td><b>+2,686 張</b><small>近3日 +4,174 / 連續 +6 日</small></td>
+          <td><b>79.9</b><small>相對大盤 +24.2%</small></td>
+          <td><b>量比 4.39</b><small>確認分 +5.3</small><small class="risk">20日線低於60日線</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>+0.04 pp</b><small>1000張 +0.35 pp</small></td>
+          <td><span class="positive">單月營收年增 +695.4%；累計營收年增 +806.8%；2026 Q3 累計 EPS 3.66</span><small class="risk">2026 Q3 累計營益率 7.1%</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=8926" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 81.01</b><small>估值帶 61.68–96.97</small><small>現價 54.90 · 低於估值帶 · 距基準 +47.6%</small><small>2026 Q3 累計 EPS 3.66 → 年化 4.88</small><small>油電燃氣同業 P/E 12.64／16.60／19.87 · n=10 · 信心中等</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.twse.com.tw/rwd/zh/afterTrading/BWIBBU_d?date=20261217&amp;selectType=ALL&amp;response=html" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>樣本不足 +0.0</b><small>熱度 28 / 信心 10</small><small class="risk">情緒樣本不足</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxQODk3MndROEJiOHlBQnNFdUpKVEt0TVdramhqci1LVC1DcEdab2dhblhYWE1yUVlHRGhPX2U1d2RZLW5nUV9vUWxONzZ1VWlkNXdRM2JfOHBhRm1EeUFfSjhhZng0bHBnbFNEZ051dG8zM1VpV1BVT0g5b0FidW12b3dNMUdGWkVuamxKZTZR?oc=5" target="_blank" rel="noreferrer">【09:33 即時新聞】台汽電(8926)股價走強，主力與外資買盤成盤中焦點<small>CMoney投資網誌 · 12/16</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=2548" target="_blank" rel="noreferrer"><strong>2548</strong> 華固</a><small class="status status-wait">等待拉回 · 100 分</small><small>等拉回，不追價</small></td>
+          <td><b>+6.0</b><small>法人 +4,432 張 / 5 天</small></td>
+          <td><b class="status status-wait">接近 · 72</b><small>站上月線；中期均線偏多；法人籌碼偏多；留意量能異常、基本面中性</small></td>
+          <td><b>+2,310 張</b><small>近3日 +3,950 / 連續 +10 日</small></td>
+          <td><b>78.3</b><small>相對大盤 +9.6%</small></td>
+          <td><b>量比 3.10</b><small>確認分 +5.3</small><small class="risk">價格、量能與籌碼未見明顯弱項</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>+1.17 pp</b><small>1000張 +1.22 pp</small></td>
+          <td><span class="positive">2026 Q3 累計 EPS 3.86；2026 Q3 累計營益率 19.7%</span><small class="risk">單月營收年增 -90.3%；累計營收年增 -42.8%</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=2548" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 44.36</b><small>估值帶 30.42–63.20</small><small>現價 101.0 · 高於估值帶 · 距基準 -56.1%</small><small>2026 Q3 累計 EPS 3.86 → 年化 5.15</small><small>建材營造同業 P/E 5.91／8.62／12.28 · n=65 · 信心較低</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估；年化 EPS 為交易所近四季 EPS 的 0.44 倍，需保守解讀</small><a class="source-link" href="https://www.twse.com.tw/rwd/zh/afterTrading/BWIBBU_d?date=20261217&amp;selectType=ALL&amp;response=html" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>中性分歧 +0.0</b><small>熱度 46 / 信心 30</small><small class="risk">情籌混合</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE9CS1ZsOU1uQ1RYTU50MW9CR2RGYnRSNndrcmlYVmszQUo4UHMzV3djYnA3aC1WemVsWmJVS1JBTGRGOEgtNl9qQXRKRkVFYnUxbGtMNDk5YW4?oc=5" target="_blank" rel="noreferrer">2548 華固- 新店最大都更案開拆！總銷衝650億華固董座鍾榮昌：房市最壞時刻已過- 股市爆料同學會<small>CMoney · 12/17</small></a><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxONVdOT1FLcndPSkw4cGNfLVo5STZHTkRmeXh0eWd5bVBxZVVocmtaNkEzWE9ZaW9XYkU0SEcycVh0bnNDVTU3a1hPS1lMb0JDTGNSLVBWcmZYVjY5VG1GNE1iYUdyMkVsc0pyUUFBVGNSYU13NmhFMUY4YTRSRnJXeFRvUkcwOUZWUjdZZGhBZUN5UQ?oc=5" target="_blank" rel="noreferrer">華固今年營收守穩百億，總銷500億大案即將啟動- 新聞<small>MoneyDJ · 12/16</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=3704" target="_blank" rel="noreferrer"><strong>3704</strong> 合勤控</a><small class="status status-wait">等待拉回 · 100 分</small><small>等拉回，不追價</small></td>
+          <td><b>+5.0</b><small>法人 +4,954 張 / 3 天</small></td>
+          <td><b class="status status-wait">接近 · 80</b><small>站上月線；法人籌碼偏多；法人買盤加速；留意中期均線未翻多、RSI過熱</small></td>
+          <td><b>+2,889 張</b><small>近3日 +4,754 / 連續 +2 日</small></td>
+          <td><b>84.1</b><small>相對大盤 +41.0%</small></td>
+          <td><b>量比 2.01</b><small>確認分 +6.5</small><small class="risk">20日線低於60日線</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>-1.75 pp</b><small>1000張 -2.02 pp</small></td>
+          <td><span class="positive">單月營收年增 +78.5%；累計營收年增 +21.3%；2026 Q3 累計 EPS 2.71</span><small class="risk">2026 Q3 累計營益率 6.1%</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=3704" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 76.42</b><small>估值帶 49.43–130.6</small><small>現價 47.60 · 低於估值帶 · 距基準 +60.5%</small><small>2026 Q3 累計 EPS 2.71 → 年化 3.61</small><small>通信網路同業 P/E 13.68／21.15／36.14 · n=59 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.twse.com.tw/rwd/zh/afterTrading/BWIBBU_d?date=20261217&amp;selectType=ALL&amp;response=html" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>樣本不足 +0.0</b><small>熱度 28 / 信心 10</small><small class="risk">情緒樣本不足</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE42NlJ4Q0oyTDNoMXQ2WnhtblZISE5udFNRNjdYT2JrSGNjWlNKU0FuTmJsRXhQOENmZmRURmJxaUNwanB0T182MmNKTnpqVmctLTBkdDU4SWE4ZnE4Q1l2MGM5ZFVkaDlIZDVGRFNJbFBXZGx5LTVYZlhBVEpKUG8?oc=5" target="_blank" rel="noreferrer">12/16 強棒旺旺來交易回顧｜合勤控(3704)表現強勢-林恩如<small>CMoney投資網誌 · 12/16</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=6221" target="_blank" rel="noreferrer"><strong>6221</strong> 晉泰</a><small class="status status-wait">等待拉回 · 88 分</small><small>等拉回，不追價</small></td>
+          <td><b>+4.5</b><small>法人 +3,593 張 / 3 天</small></td>
+          <td><b class="status status-wait">接近 · 79</b><small>站上月線；中期均線偏多；法人籌碼偏多；留意法人買盤未加速、RSI過熱</small></td>
+          <td><b>-1,892 張</b><small>近3日 +930 / 連續 -2 日</small></td>
+          <td><b>87.6</b><small>相對大盤 +53.1%</small></td>
+          <td><b>量比 2.31</b><small>確認分 +3.1</small><small class="risk">法人買盤減速</small></td>
+          <td><b>-9.8%</b><small>融資 -806 張 / 融券 -73 張</small></td>
+          <td><b>+0.66 pp</b><small>1000張 +0.99 pp</small></td>
+          <td><span class="positive">單月營收年增 +182.7%；2026 Q3 累計 EPS 1.65；2026 Q3 累計營益率 9.9%</span><small class="risk">累計營收年增 -1.4%</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=6221" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 43.16</b><small>估值帶 27.21–50.12</small><small>現價 50.70 · 高於估值帶 · 距基準 -14.9%</small><small>2026 Q3 累計 EPS 1.65 → 年化 2.20</small><small>資訊服務同業 P/E 12.37／19.62／22.78 · n=37 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.tpex.org.tw/openapi/v1/tpex_mainboard_peratio_analysis" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>中性分歧 +0.0</b><small>熱度 39 / 信心 20</small><small class="risk">情籌混合</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxNVkE0bm83UmxLWXYyNmFZZ1JtdVhwNDhFTVJwRmtRci1YNUs0OXpMMlVXdm1GakJGT3pwVHlXeE53cGVkaEhoelJIWXRQVUtJU0RjSlZlN05TbkdOZVVBdUpuekZrLW80N2xNS09vbFg3Y0Q3dDlGelNIWndsdmQ2R1V3Y3V4NkRGVWszZVN3?oc=5" target="_blank" rel="noreferrer">【09:56 即時新聞】晉泰(6221)走強，資安與系統整合題材續成盤中焦點<small>CMoney投資網誌 · 12/16</small></a><a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUFViX2Z0dFhtTHZiTnBwYTJNY1FxRXZlbjVBa3ZXaDhaR3ZFUXVYeXZvRWRDV3ZlZVZmLXhNYXJvVEJ0LW9YWVAzZmpyQ1M3TjR3cWtSVDFrSzdnaUhtSTVXbjB4YkxUWUFBM0JoVllwbkQ0ektLX3g3Xzg1VkNKRTh5MFRaSURE?oc=5" target="_blank" rel="noreferrer">《資服股》注意股：晉泰 近5日漲32.44%<small>富聯網 · 12/17</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr></tbody></table></div>
+      </section>
+    
+      <section class="band" id="bad_price_up">
+        <div class="section-head"><div><span class="eyebrow">03</span><h2>籌碼差 / 股價上漲</h2></div><p>可能是事件行情或軋空；沒有籌碼改善前避免追高。</p></div>
+        
+    <div class="table-wrap"><table>
+      <thead><tr><th>股票 / 確認狀態</th><th>每日法人分</th><th>浦男式近似</th><th>法人加速度</th><th>RSI / 相對強弱</th><th>量價確認</th><th>融資融券</th><th>每週集保確認</th><th>基本面</th><th>EPS × 同業 P/E 估值</th><th>情緒 / 情籌</th><th>近期消息</th><th>論壇討論</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=6614" target="_blank" rel="noreferrer"><strong>6614</strong> 資拓宏宇</a><small class="status status-risk">風險警示 · 41 分</small><small>背離警戒，避免追高</small></td>
+          <td><b>-5.3</b><small>法人 -1,300 張 / 1 天</small></td>
+          <td><b class="status status-risk">未命中 · 55</b><small>站上月線；中期均線偏多；明顯強於大盤；留意法人籌碼偏弱、法人買盤未加速</small></td>
+          <td><b>-550 張</b><small>近3日 -945 / 連續 -4 日</small></td>
+          <td><b>79.2</b><small>相對大盤 +121.0%</small></td>
+          <td><b>量比 3.65</b><small>確認分 +1.4</small><small class="risk">法人買盤減速</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>-1.17 pp</b><small>1000張 -0.59 pp</small></td>
+          <td><span class="positive">單月營收年增 +189.8%；累計營收年增 +31.8%；2026 Q3 累計 EPS 0.33</span><small class="risk">2026 Q3 累計營益率 0.7%</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=6614" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 8.15</b><small>估值帶 5.65–11.88</small><small>現價 81.60 · 高於估值帶 · 距基準 -90.0%</small><small>2026 Q3 累計 EPS 0.33 → 年化 0.44</small><small>數位雲端同業 P/E 12.83／18.53／26.99 · n=29 · 信心較低</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估；年化 EPS 為交易所近四季 EPS 的 0.30 倍，需保守解讀</small><a class="source-link" href="https://www.twse.com.tw/rwd/zh/afterTrading/BWIBBU_d?date=20261217&amp;selectType=ALL&amp;response=html" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>中性分歧 +0.0</b><small>熱度 46 / 信心 30</small><small class="risk">情籌混合</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxQa3FzSHdzOVZHZG54Zk4xVGNTaUpYOVJBeHhUTm5tNzl3WTAyZU0xSDlSLVNCRExtajFnTnZjVnREVlVoTHNVOGwtblNqclB3S1BlNjlPdlA4TmluMEpPdkFpTWcyTERJUHVpMEpIZGtSQlhXTC14d1Z6UWhvQnRNUHpUNm1Sd1FLTklQa3dn?oc=5" target="_blank" rel="noreferrer">【10:56 即時新聞】資拓宏宇(6614)亮燈漲停，主力積極進場成盤中焦點<small>CMoney投資網誌 · 12/17</small></a><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uTjhXNTJNQUZYZWh0NFRrdWQzZnhwazh3MWhSd3dMNDZSV1diM01hX0RRQ2hqd2tVMzNrbmM2dEpNV0hiRjR2bjdYeU5FTmxNUGg0ZDJPZHU?oc=5" target="_blank" rel="noreferrer">6614 資拓宏宇- 🔥 多檔亮燈，法人籌碼卻不同調！-歡迎訂閱YouTube - 股市爆料同學會<small>CMoney · 12/17</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=6416" target="_blank" rel="noreferrer"><strong>6416</strong> 瑞祺電通</a><small class="status status-risk">風險警示 · 43 分</small><small>背離警戒，避免追高</small></td>
+          <td><b>-5.7</b><small>法人 -2,140 張 / 1 天</small></td>
+          <td><b class="status status-wait">接近 · 66</b><small>站上月線；中期均線偏多；明顯強於大盤；留意法人籌碼偏弱、法人買盤未加速</small></td>
+          <td><b>-1,758 張</b><small>近3日 -2,048 / 連續 -3 日</small></td>
+          <td><b>76.0</b><small>相對大盤 +36.2%</small></td>
+          <td><b>量比 2.59</b><small>確認分 +1.8</small><small class="risk">法人買盤減速</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>-0.44 pp</b><small>1000張 -1.87 pp</small></td>
+          <td><span class="positive">單月營收年增 +61.8%；累計營收年增 +39.7%；2026 Q3 累計 EPS 5.40</span><small class="risk">仍需觀察下一期財報延續性</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=6416" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 146.2</b><small>估值帶 98.50–260.2</small><small>現價 155.5 · 估值帶內 · 距基準 -6.0%</small><small>2026 Q3 累計 EPS 5.40 → 年化 7.20</small><small>通信網路同業 P/E 13.68／20.30／36.14 · n=59 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.twse.com.tw/rwd/zh/afterTrading/BWIBBU_d?date=20261217&amp;selectType=ALL&amp;response=html" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>中性分歧 +0.0</b><small>熱度 46 / 信心 30</small><small class="risk">情籌混合</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxPcTRUVnE4UUl4eURSZVQzbVpLa3NYdXZhQ3N2YmRvb2RCR3d4dmpvTDQxQlBzbG8tbjU1ZVR3VGpZbUpjdFBJU0xxUHFHNmFweDFhcTZVTXRwM3BNSjRUT3NkRVB6aVl1SXNqWm5ieUZpMUE4UVd6cXNZZ2ZaTFJPbEN4VG9wU2VUT1JoMWV0ZHo?oc=5" target="_blank" rel="noreferrer">【即時新聞】瑞祺電通受惠美資安政策強攻漲停，11月營收大增逾6成！<small>CMoney投資網誌 · 12/14</small></a><a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxQUnhRbHJtUUJ6THNya29IcDFhUnMxZjNZY0EzbzIwTmlaMzNiVVEtT2l4M3Zxd2ZyWWxaQ2ZTaXd5R1VhcXFuVDFZSlBCRUVWQ1JGSnl1dVo4Y2NSeGxuT1BpZE9KZHVtVGYtUXFmUHQ5NVlkR2dBQVVLOENHZWgySHQzZUVOQ3VxMmc?oc=5" target="_blank" rel="noreferrer">買盤受惠美國資安政策，瑞祺電通(6416)連兩日漲停-CMoney研究員發文<small>CMoney投資網誌 · 12/16</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=2374" target="_blank" rel="noreferrer"><strong>2374</strong> 佳能</a><small class="status status-risk">風險警示 · 41 分</small><small>背離警戒，避免追高</small></td>
+          <td><b>-6.5</b><small>法人 -4,154 張 / 0 天</small></td>
+          <td><b class="status status-wait">接近 · 60</b><small>站上月線；明顯強於大盤；基本面有支撐；留意中期均線未翻多、法人籌碼偏弱</small></td>
+          <td><b>-995 張</b><small>近3日 -2,912 / 連續 -7 日</small></td>
+          <td><b>68.7</b><small>相對大盤 +31.1%</small></td>
+          <td><b>量比 2.96</b><small>確認分 +1.8</small><small class="risk">20日線低於60日線；法人買盤減速</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>-0.38 pp</b><small>1000張 +1.15 pp</small></td>
+          <td><span class="positive">單月營收年增 +27.0%；累計營收年增 +34.6%；2026 Q3 累計 EPS 2.55</span><small class="risk">仍需觀察下一期財報延續性</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=2374" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 66.64</b><small>估值帶 41.07–100.9</small><small>現價 58.60 · 估值帶內 · 距基準 +13.7%</small><small>2026 Q3 累計 EPS 2.55 → 年化 3.40</small><small>光電同業 P/E 12.08／19.60／29.67 · n=73 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.twse.com.tw/rwd/zh/afterTrading/BWIBBU_d?date=20261217&amp;selectType=ALL&amp;response=html" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>偏多 +29.7</b><small>熱度 46 / 信心 30</small><small class="risk">熱門但法人撤退</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YSE1raHN6ZC0wOXJVRWgzaDVIYnRnMFZrYm5MWEppVFpoZEw4NjRkSUk5Y0xXdXFHSUItOEZjNXM0V3lfaDB4TFFNd2I0Wko5ZU84RGFDR0c?oc=5" target="_blank" rel="noreferrer">2374 佳能 - 帶量站穩季線 午盤再攻漲停 散戶急獲利 加空 - 股市爆料同學會<small>CMoney · 12/17</small></a><a href="https://news.google.com/rss/articles/CBMi2gNBVV95cUxOeTZLaXo0VE00bmpGcGU4TnlVVjBUa0p4dDlvd1hjOEZObF9aZE9WYzlWZ3RPZFA4MEpTRjFXbE96WnFXSFRoc3JlQ0tUMmRsZWVlOHkyVjdqZHdodDFSWjM0NEFpcmpwZTlwMzNyaWljWHRjdjd6bDhUa0NoR0ZRMGdHWDJ1aEZ5Vng4OWRiMVZUSmdLNk9hcHR2bXpzM0JrRlUybS1NTWlvSy1tdDEyVHB0eW94dXZTTVpPQ1Y0WHctd0FOa2p4SWI1V201c1hYRkgxamEycXRnTjNKejFBeUFvcVhMeWJ1RGtaYWdmeGJYdHRxa2hoOTNPTklsQTZQZHlDdTlVMWdRUlhiMmdzRnRvX2RUcGZWaXpXTkIyaEhaYW1ibFY0dDlWTHUxWURST20ydjZWNmNfQlJZNzdRY1l0Rmgyd2c1Z1lvaHg2VWNBbC1TMVkzSy1EcnJMQS16OUJBTWtHdWJfVFVHTjZ2RE1Dam1PQS1SbG9adUZzandsZlAtWUlKSW85MmFWQm5DMjVjLU1mOTJSeU8ydFhZX3lmLXZXVE8zTlJPT0JZTVI5QTNrQjM1ZGVTX25DM2ZGanRuTkFUQmdWNXZJbHU2SkZqSndZVUxJMWc?oc=5" target="_blank" rel="noreferrer">OpenAI亮出新武器！所羅門、佳能8檔機器人概念股一度漲停 分析師揭選股策略<small>Yahoo股市 · 12/15</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=7777" target="_blank" rel="noreferrer"><strong>7777</strong> 能率亞洲</a><small class="status status-risk">風險警示 · 37 分</small><small>背離警戒，避免追高</small></td>
+          <td><b>-4.4</b><small>法人 -1,554 張 / 1 天</small></td>
+          <td><b class="status status-risk">未命中 · 48</b><small>站上月線；明顯強於大盤；流動性足夠；留意中期均線未翻多、法人籌碼偏弱</small></td>
+          <td><b>-695 張</b><small>近3日 -1,052 / 連續 +1 日</small></td>
+          <td><b>70.8</b><small>相對大盤 +24.2%</small></td>
+          <td><b>量比 2.58</b><small>確認分 +0.8</small><small class="risk">20日線低於60日線；法人買盤減速</small></td>
+          <td><b>-4.5%</b><small>融資 -142 張 / 融券 +9 張</small></td>
+          <td><b>+0.22 pp</b><small>1000張 +0.00 pp</small></td>
+          <td><span class="positive">2026 Q3 累計 EPS 0.28；2026 Q3 累計營益率 64.2%</span><small class="risk">單月營收年增 -520.5%；累計營收年增 -266.6%</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=7777" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 4.30</b><small>估值帶 3.70–5.99</small><small>現價 28.40 · 高於估值帶 · 距基準 -84.9%</small><small>2026 Q3 累計 EPS 0.28 → 年化 0.37</small><small>其他同業 P/E 9.90／11.51／16.04 · n=63 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.tpex.org.tw/openapi/v1/tpex_mainboard_peratio_analysis" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>中性分歧 +0.0</b><small>熱度 39 / 信心 20</small><small class="risk">情籌混合</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PTlJMZmllQjcwVGwwUmJKMVE4SUVFRjQ3UGRxRWJDTWdXNTk4Qzc2UUNmYk9YMXBMeVNtUzBfYWNpVEVNeHVJUFQyMEFIS0wxdHlUT3ppN1dLM2o0Z3Z1cVc0Z1A?oc=5" target="_blank" rel="noreferrer">盤中速報 - 能率亞洲(7777)股價拉至漲停，漲停價27.05元，成交2,482張<small>TradingView · 12/14</small></a><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxPMlpra1dEbkNIX214ZzVpelY3OGwwLWgtcE5sSXJodzJZdDE3N01TQlRrSXZoY1JmUGgyV3ZlbXVRTTkxT2hxLXVIY0NtMVBDb1ZxN0hYTjdiRDliYzVRU1RudFQtVkREdjJmQUFHX2pGeHNEZGNPcmtzVlpreUh6ZU1HbHZZR19SVW9hZFB3?oc=5" target="_blank" rel="noreferrer">【12:39 即時新聞】能率亞洲(7777) 股價走強，盤中買盤關注投資布局<small>CMoney投資網誌 · 12/14</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=6199" target="_blank" rel="noreferrer"><strong>6199</strong> 天品</a><small class="status status-risk">風險警示 · 65 分</small><small>背離警戒，避免追高</small></td>
+          <td><b>-5.3</b><small>法人 -2,558 張 / 1 天</small></td>
+          <td><b class="status status-wait">接近 · 72</b><small>站上月線；中期均線偏多；法人買盤加速；留意法人籌碼偏弱、買超延續不足</small></td>
+          <td><b>+453 張</b><small>近3日 -661 / 連續 +1 日</small></td>
+          <td><b>92.3</b><small>相對大盤 +7.1%</small></td>
+          <td><b>量比 0.95</b><small>確認分 +5.7</small><small class="risk">融資單日增幅偏高</small></td>
+          <td><b>+8.3%</b><small>融資 +314 張 / 融券 +26 張</small></td>
+          <td><b>-0.04 pp</b><small>1000張 +0.18 pp</small></td>
+          <td><span class="positive">單月營收年增 +117.2%；累計營收年增 +319.0%；2026 Q3 累計 EPS 11.60</span><small class="risk">仍需觀察下一期財報延續性</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=6199" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 178.2</b><small>估值帶 153.6–268.0</small><small>現價 184.0 · 估值帶內 · 距基準 -3.2%</small><small>2026 Q3 累計 EPS 11.60 → 年化 15.47</small><small>其他同業 P/E 9.93／11.52／17.33 · n=64 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.tpex.org.tw/openapi/v1/tpex_mainboard_peratio_analysis" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>樣本不足 +0.0</b><small>熱度 0 / 信心 0</small><small class="risk">情緒樣本不足</small></td>
+          <td class="news"><span>近期沒有通過股票語境篩選的新聞</span></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=8033" target="_blank" rel="noreferrer"><strong>8033</strong> 雷虎</a><small class="status status-risk">風險警示 · 38 分</small><small>背離警戒，避免追高</small></td>
+          <td><b>-3.5</b><small>法人 -3,494 張 / 3 天</small></td>
+          <td><b class="status status-wait">接近 · 62</b><small>站上月線；買超具延續性；明顯強於大盤；留意中期均線未翻多、法人籌碼偏弱</small></td>
+          <td><b>-3,356 張</b><small>近3日 -3,582 / 連續 +1 日</small></td>
+          <td><b>53.8</b><small>相對大盤 +3.4%</small></td>
+          <td><b>量比 1.71</b><small>確認分 -0.1</small><small class="risk">20日線低於60日線；法人買盤減速</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>+0.29 pp</b><small>1000張 +0.66 pp</small></td>
+          <td><span class="positive">累計營收年增 +13.7%；2026 Q3 累計 EPS 0.48</span><small class="risk">單月營收年增 -0.8%；2026 Q3 累計營益率 -0.5%</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=8033" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 7.37</b><small>估值帶 6.34–10.27</small><small>現價 121.5 · 高於估值帶 · 距基準 -93.9%</small><small>2026 Q3 累計 EPS 0.48 → 年化 0.64</small><small>其他同業 P/E 9.90／11.51／16.04 · n=63 · 信心較低</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估；年化 EPS 為交易所近四季 EPS 的 2.00 倍，需保守解讀</small><a class="source-link" href="https://www.twse.com.tw/rwd/zh/afterTrading/BWIBBU_d?date=20261217&amp;selectType=ALL&amp;response=html" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>中性分歧 +0.0</b><small>熱度 46 / 信心 30</small><small class="risk">情籌混合</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMi7gJBVV95cUxOZng2eTZ2SGM1YXltYUIyamM1REtWUDJNUDJGWEJCSVJDUGtjWG1DOUwtZGZON3FXNVg3eHJUZm5IS1hvTDJEc01jcVJrNGcxblJLcV9pNHNIeWdiVTlVdmpLX0gyaHdVSTlJdEU1X3gxUTB6RGpSUXBETmVPTDZoM3dfb29USnRtY1c1YzJ1dmUtZFNVbUVVV3J2aEM3OFBYRDd3c0R3a1I0MXBzb0pzUXlPX09teGFTbWlxc0xWellUOXJFMGdFUzg4aTh2VXV4MUREQVNraFhPZ19vMjVubDVCWUZUUjY1WGVaemVQTThRM2w1RTUzUE5CSnpJYmFxbTFpTnVOemcwSjdnSmU1bTRQYkhQZVdXYjFhVnJMTFN3a2FRYUFjN0tOTDdIQU9nb1ZOckdsRDhLZ09qVnM0Vk9kMUVTUTBXdmNJZ0JmaWdJQnFLby1DQTNDVUZYQWZUM293ZE1aSjI0WE5vd3c?oc=5" target="_blank" rel="noreferrer">30天暴漲118%！「這檔」6天再飆43%、雷虎本益比衝389倍 20檔注意股曝光<small>Yahoo股市 · 12/17</small></a><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxNb0twN2ROVDVEY3NWVVVLc2hBX28taUtTbkg0cE0yVlBJSjY0OVNnRTVvQ2FVWC1INlY1RnU4aldoOV9ncTRZaWpXMnhtYnJoaXljZHdldW5DOWY2Z1RpZjVWQWFjNjhoeGJ0Wl9pQXcyVmVscV9OeFZlTE1kVW8tZEh4a3E0RmIwamVxZ2lNNEY?oc=5" target="_blank" rel="noreferrer">【即時新聞】雷虎(8033)備戰國防部322億無人機大單，股價強攻漲停127.5元鎖死！<small>CMoney投資網誌 · 12/15</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=3718" target="_blank" rel="noreferrer"><strong>3718</strong> 中光電投控</a><small class="status status-risk">風險警示 · 32 分</small><small>背離警戒，避免追高</small></td>
+          <td><b>-4.1</b><small>法人 -3,147 張 / 1 天</small></td>
+          <td><b class="status status-risk">未命中 · 50</b><small>站上月線；明顯強於大盤；量價健康；留意中期均線未翻多、法人籌碼偏弱</small></td>
+          <td><b>-2,924 張</b><small>近3日 -2,890 / 連續 -3 日</small></td>
+          <td><b>58.0</b><small>相對大盤 +12.9%</small></td>
+          <td><b>量比 1.30</b><small>確認分 +0.4</small><small class="risk">20日線低於60日線；法人買盤減速；融資單日增幅偏高</small></td>
+          <td><b>+8.3%</b><small>融資 +729 張 / 融券 -27 張</small></td>
+          <td><b>+0.87 pp</b><small>1000張 +0.55 pp</small></td>
+          <td><span class="positive">尚無明確成長訊號</span><small class="risk">2026 Q3 累計 EPS -0.47；2026 Q3 累計營益率 -0.8%</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=3718" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>不適用</b><small>年化 EPS 非正數，不適合使用本益比估值</small></td>
+          <td><b>樣本不足 +0.0</b><small>熱度 28 / 信心 10</small><small class="risk">情緒樣本不足</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxQdmlNbHZyNUlSZGRId2hHdXQ5M1dfcGlMTHl5Q3kyWmFhZFJRVU9oMmJxWjZjTXU2amxsRnZOSXRXaVlEWFlRM0puLWxEQzkxNTJWVVBEMU5sbjVBdTB2UTZYd2ZFUUlPYzMwbXoxa2dpel8tbjlLOERUWUtId2p1WmdwN01IVk1xNTdwSnFn?oc=5" target="_blank" rel="noreferrer">【09:22 即時新聞】中光電投控(3718)亮燈漲停，市場關注顯示應用動能<small>CMoney投資網誌 · 12/15</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr></tbody></table></div>
+      </section>
+    
+      <section class="band" id="bad_price_down">
+        <div class="section-head"><div><span class="eyebrow">04</span><h2>籌碼差 / 股價下跌</h2></div><p>籌碼與價格同弱，原則上迴避，等待法人與大戶同時回補。</p></div>
+        
+    <div class="table-wrap"><table>
+      <thead><tr><th>股票 / 確認狀態</th><th>每日法人分</th><th>浦男式近似</th><th>法人加速度</th><th>RSI / 相對強弱</th><th>量價確認</th><th>融資融券</th><th>每週集保確認</th><th>基本面</th><th>EPS × 同業 P/E 估值</th><th>情緒 / 情籌</th><th>近期消息</th><th>論壇討論</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=4927" target="_blank" rel="noreferrer"><strong>4927</strong> 泰鼎-KY</a><small class="status status-risk">風險警示 · 19 分</small><small>迴避，等待籌碼翻正</small></td>
+          <td><b>-3.4</b><small>法人 -1,938 張 / 2 天</small></td>
+          <td><b class="status status-risk">未命中 · 23</b><small>法人買盤加速；流動性足夠；留意未站月線、中期均線未翻多</small></td>
+          <td><b>+1,755 張</b><small>近3日 -229 / 連續 +2 日</small></td>
+          <td><b>40.0</b><small>相對大盤 -14.1%</small></td>
+          <td><b>量比 0.77</b><small>確認分 -1.8</small><small class="risk">收盤跌破20日線；20日線低於60日線；近20日弱於大盤</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>-9.47 pp</b><small>1000張 -10.72 pp</small></td>
+          <td><span class="positive">單月營收年增 +116.0%；累計營收年增 +24.7%</span><small class="risk">2026 Q3 累計 EPS -6.06；2026 Q3 累計營益率 -14.3%</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=4927" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>不適用</b><small>年化 EPS 非正數，不適合使用本益比估值</small></td>
+          <td><b>樣本不足 +9.9</b><small>熱度 28 / 信心 10</small><small class="risk">情緒樣本不足</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE8wS0FuVmg2VWk1bGh2aXlyMi1IUWhNNEFzbHhoZ3M4QWRfbWlha1BLcXBtYVliQkw0TEVBemIzbUxQYWNhZG0wVnZOdEw3eGc?oc=5" target="_blank" rel="noreferrer">泰鼎-KY:公告本公司董事會決議辦理現金增資發行新股<small>鉅亨網 · 12/17</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=2313" target="_blank" rel="noreferrer"><strong>2313</strong> 華通</a><small class="status status-risk">風險警示 · 31 分</small><small>迴避，等待籌碼翻正</small></td>
+          <td><b>-6.5</b><small>法人 -31,244 張 / 0 天</small></td>
+          <td><b class="status status-risk">未命中 · 50</b><small>明顯強於大盤；基本面有支撐；動能強但未過熱；留意未站月線、中期均線未翻多</small></td>
+          <td><b>-1,314 張</b><small>近3日 -17,001 / 連續 -8 日</small></td>
+          <td><b>50.4</b><small>相對大盤 +10.5%</small></td>
+          <td><b>量比 2.87</b><small>確認分 -1.1</small><small class="risk">收盤跌破20日線；20日線低於60日線；法人買盤減速</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>+2.14 pp</b><small>1000張 +1.73 pp</small></td>
+          <td><span class="positive">單月營收年增 +22.7%；累計營收年增 +15.2%；2026 Q3 累計 EPS 4.31</span><small class="risk">仍需觀察下一期財報延續性</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=2313" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 113.4</b><small>估值帶 75.51–162.4</small><small>現價 186.0 · 高於估值帶 · 距基準 -39.0%</small><small>2026 Q3 累計 EPS 4.31 → 年化 5.75</small><small>電子零組件同業 P/E 13.14／19.73／28.26 · n=142 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.twse.com.tw/rwd/zh/afterTrading/BWIBBU_d?date=20261217&amp;selectType=ALL&amp;response=html" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>中性分歧 -5.4</b><small>熱度 88 / 信心 73</small><small class="risk">高熱分歧</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMikANBVV95cUxPUTM0Z3A5UTNDaUp1a2ZqUUtTVTFrYXBWYjlac1hhaUpOek9EU1VmN0JSNXA4TXJkdkR5d0NfTEp5TGV5NHQyNFp4R3cyYWt1UkFEZjhPT1pacnhIb3h3VDlLcHhIcU9sMDZheUx2Ym93NlhmRVJYVnRpLS1HdWlFUTY1T19ENnozcFA4R0lvUWlqVUdRUzBvWFJvM2NHdUdNUGNZeUxzS0ppQVFTbzVkcXBWOUwyRzRHS1gtUFlBSkdBYldyX3Q2cHlHM3B2VDF3Q3pYVS02cEhzNXUtRW1OUnRRcGhFVUxWX25KYmRMclJJdGY0Vm9GSGsyb041WlR2NnAydTREbk40THM0NzE2SnhmX0FycTJkb2Y3QjZ0WWtvZTNPSGpLX3Y2MGNuNUtpRnVSbERYVmYwMk9CY0RrcGRJVXVOTjk1LUVxV0dqcEg2UEJPeWFhQWhIT1hmc3JTU2lGQ1ctdHd5VmhDbjNva3E2UVlIZ0hYZ1gxSllHM01sdE5HcHBkdFVuZzBCUjhh?oc=5" target="_blank" rel="noreferrer">【Follow法人】外資甩賣華通、緯創破萬張 反手敲進萬張中信金<small>Yahoo股市 · 12/17</small></a><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxOS1Qtdk9YcVEtWkEwcExFTEVYRkl5OEtpQ2pmUW4xaldqbEdtaHZReTNKMVJVeFdPYllhTHBNYk1COG9KeFBTLUxrMi1ZdUtuSHE3bDNvLXVRVE0wTFB0SzZ1U29CRGJ4YUNSYjNVcGV5R0p4RHRCcHRqczFibmNEdmVZcUEwSHZRZlVoeTVTRS0?oc=5" target="_blank" rel="noreferrer">【即時新聞】華通打入太空資料中心供應鏈，最快上半年定案啟動拉貨動能！<small>CMoney投資網誌 · 12/17</small></a></td>
+          <td class="news"><a href="https://www.ptt.cc/bbs/Stock/M.1797240495.A.0AA.html" target="_blank" rel="noreferrer">[新聞] 光模塊PCB跌價？ 華通及臻鼎-KY急打臉傳<small>PTT Stock · 12-14 · 63 留言</small></a></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=8070" target="_blank" rel="noreferrer"><strong>8070</strong> 長華*</a><small class="status status-risk">風險警示 · 14 分</small><small>迴避，等待籌碼翻正</small></td>
+          <td><b>-4.9</b><small>法人 -5,861 張 / 1 天</small></td>
+          <td><b class="status status-risk">未命中 · 26</b><small>基本面有支撐；流動性足夠；留意未站月線、中期均線未翻多</small></td>
+          <td><b>-4,159 張</b><small>近3日 -4,859 / 連續 -1 日</small></td>
+          <td><b>42.5</b><small>相對大盤 -4.9%</small></td>
+          <td><b>量比 3.91</b><small>確認分 -5.4</small><small class="risk">收盤跌破20日線；20日線低於60日線；近20日弱於大盤；法人買盤減速</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>+0.42 pp</b><small>1000張 -0.11 pp</small></td>
+          <td><span class="positive">單月營收年增 +52.7%；累計營收年增 +31.7%；2026 Q3 累計 EPS 2.25</span><small class="risk">仍需觀察下一期財報延續性</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=8070" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 25.62</b><small>估值帶 18.87–30.36</small><small>現價 39.95 · 高於估值帶 · 距基準 -35.9%</small><small>2026 Q3 累計 EPS 2.25 → 年化 3.00</small><small>電子通路同業 P/E 6.29／8.54／10.12 · n=26 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.twse.com.tw/rwd/zh/afterTrading/BWIBBU_d?date=20261217&amp;selectType=ALL&amp;response=html" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>樣本不足 +0.0</b><small>熱度 28 / 信心 10</small><small class="risk">情緒樣本不足</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxPWTNXeFJvMU9HNG5SdTBvbWFydm9wcGtJYUh1WlAzQzYtOE9vZnVHWEpJMGU1R2F5QnJURUlVTGozb21XeGVvc2FmMWMzNU9GazRLVEtrY2xpdWZlaUJIbUFieWdra3djbmk1QUc3dFZqYS1JTVExN1V4YmxZZHlibnBKdk5rSzV0U1EzQ0dsekc?oc=5" target="_blank" rel="noreferrer">【即時新聞】長華*決議買回1000張庫藏股，上限68.8元轉讓員工引關注！<small>CMoney投資網誌 · 12/17</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=1802" target="_blank" rel="noreferrer"><strong>1802</strong> 台玻</a><small class="status status-risk">風險警示 · 23 分</small><small>迴避，等待籌碼翻正</small></td>
+          <td><b>-5.7</b><small>法人 -41,529 張 / 1 天</small></td>
+          <td><b class="status status-risk">未命中 · 47</b><small>法人買盤加速；相對大盤偏強；基本面有支撐；留意未站月線、中期均線未翻多</small></td>
+          <td><b>+3,278 張</b><small>近3日 -13,530 / 連續 -1 日</small></td>
+          <td><b>52.2</b><small>相對大盤 +0.2%</small></td>
+          <td><b>量比 0.30</b><small>確認分 -0.9</small><small class="risk">收盤跌破20日線；20日線低於60日線；成交量不足</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>-6.40 pp</b><small>1000張 -6.57 pp</small></td>
+          <td><span class="positive">單月營收年增 +57.6%；累計營收年增 +25.9%；2026 Q3 累計 EPS 1.57</span><small class="risk">仍需觀察下一期財報延續性</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=1802" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>不適用</b><small>同產業有效 P/E 樣本不足（4 檔）</small></td>
+          <td><b>中性分歧 +0.0</b><small>熱度 46 / 信心 30</small><small class="risk">情籌混合</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zS3FvZDdnTmJYUUZhblJTem9hSkZCRFBfd0RhbjJHcktzZlltRExFM29UdHZjQU0yc0pvb3pUVVFkb2hPSjgzVlpfWkFWVGRJMWVNdGcyTHZzOXZydVhB0gFkQVVfeXFMTmRLdFZfaGdaUFBCNVUtWEV5elhidmhBdC1YMmE0ZE81MGJ4Y1ZLc3pwRWgxcmNzNFRRMTVvdk1lZjBvX2pvZVNWUHJHMV9pT1FRWjlfdjBMLWJVZHpzdnVMVWNVUw?oc=5" target="_blank" rel="noreferrer">焦點股》台玻：三大法人同步轉買 直衝漲停<small>自由財經 · 12/17</small></a><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxQSmM0UUhDOEJuR2FST0NYWGxMcUxRMnJpVWY2d0V3YUNFWkZicGpMbkhKRzFGWFktMFNtR1hkV3pWNnU1SV9yMnJITkNvSEtkejJVLWQ2YUVIYTB3VmpySFZfeHcxWWVEekU2bWNvVDNZSWN1QWJnQWx6Nlc5U1I2LUtCbUZPREs4ZVkwN2Z3?oc=5" target="_blank" rel="noreferrer">【09:20 即時新聞】台玻(1802)亮燈漲停，AI高階玻纖布題材吸睛<small>CMoney投資網誌 · 12/17</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=6890" target="_blank" rel="noreferrer"><strong>6890</strong> 來億-KY</a><small class="status status-risk">風險警示 · 9 分</small><small>迴避，等待籌碼翻正</small></td>
+          <td><b>-4.7</b><small>法人 -1,347 張 / 0 天</small></td>
+          <td><b class="status status-risk">未命中 · 16</b><small>基本面偏正向；流動性足夠；留意未站月線、中期均線未翻多</small></td>
+          <td><b>-216 張</b><small>近3日 -843 / 連續 -7 日</small></td>
+          <td><b>30.7</b><small>相對大盤 -22.7%</small></td>
+          <td><b>量比 3.77</b><small>確認分 -5.2</small><small class="risk">收盤跌破20日線；20日線低於60日線；近20日弱於大盤；法人買盤減速</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>+0.18 pp</b><small>1000張 +0.00 pp</small></td>
+          <td><span class="positive">單月營收年增 +9.6%；2026 Q3 累計 EPS 6.68</span><small class="risk">累計營收年增 -5.4%；2026 Q3 累計營益率 7.8%</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=6890" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 98.06</b><small>估值帶 83.90–105.7</small><small>現價 116.5 · 高於估值帶 · 距基準 -15.8%</small><small>2026 Q3 累計 EPS 6.68 → 年化 8.91</small><small>運動休閒同業 P/E 9.42／11.01／11.87 · n=16 · 信心中等</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.twse.com.tw/rwd/zh/afterTrading/BWIBBU_d?date=20261217&amp;selectType=ALL&amp;response=html" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>樣本不足 +0.0</b><small>熱度 0 / 信心 0</small><small class="risk">情緒樣本不足</small></td>
+          <td class="news"><span>近期沒有通過股票語境篩選的新聞</span></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=5904" target="_blank" rel="noreferrer"><strong>5904</strong> 寶雅*</a><small class="status status-risk">風險警示 · 35 分</small><small>迴避，等待籌碼翻正</small></td>
+          <td><b>-3.1</b><small>法人 -3,525 張 / 0 天</small></td>
+          <td><b class="status status-risk">未命中 · 37</b><small>法人買盤加速；量價健康；基本面有支撐；留意未站月線、中期均線未翻多</small></td>
+          <td><b>+564 張</b><small>近3日 -1,153 / 連續 -5 日</small></td>
+          <td><b>25.7</b><small>相對大盤 -16.6%</small></td>
+          <td><b>量比 1.24</b><small>確認分 -2.3</small><small class="risk">收盤跌破20日線；20日線低於60日線；近20日弱於大盤</small></td>
+          <td><b>-1.6%</b><small>融資 -51 張 / 融券 +0 張</small></td>
+          <td><b>+0.23 pp</b><small>1000張 +0.54 pp</small></td>
+          <td><span class="positive">單月營收年增 +5.0%；累計營收年增 +13.3%；2026 Q3 累計 EPS 2.70</span><small class="risk">仍需觀察下一期財報延續性</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=5904" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 43.52</b><small>估值帶 33.19–53.39</small><small>現價 60.00 · 高於估值帶 · 距基準 -27.5%</small><small>2026 Q3 累計 EPS 2.70 → 年化 3.60</small><small>居家生活同業 P/E 9.22／12.09／14.83 · n=29 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.tpex.org.tw/openapi/v1/tpex_mainboard_peratio_analysis" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>樣本不足 +0.0</b><small>熱度 0 / 信心 0</small><small class="risk">情緒樣本不足</small></td>
+          <td class="news"><span>近期沒有通過股票語境篩選的新聞</span></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=1815" target="_blank" rel="noreferrer"><strong>1815</strong> 富喬</a><small class="status status-risk">風險警示 · 27 分</small><small>迴避，等待籌碼翻正</small></td>
+          <td><b>-4.8</b><small>法人 -9,849 張 / 1 天</small></td>
+          <td><b class="status status-risk">未命中 · 41</b><small>法人買盤加速；基本面有支撐；動能強但未過熱；留意未站月線、中期均線未翻多</small></td>
+          <td><b>+811 張</b><small>近3日 -6,143 / 連續 -4 日</small></td>
+          <td><b>51.7</b><small>相對大盤 -2.8%</small></td>
+          <td><b>量比 0.44</b><small>確認分 -0.8</small><small class="risk">收盤跌破20日線；20日線低於60日線；成交量不足</small></td>
+          <td><b>-6.4%</b><small>融資 -2,468 張 / 融券 -345 張</small></td>
+          <td><b>-7.30 pp</b><small>1000張 -6.68 pp</small></td>
+          <td><span class="positive">單月營收年增 +89.0%；累計營收年增 +61.6%；2026 Q3 累計 EPS 3.41</span><small class="risk">仍需觀察下一期財報延續性</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=1815" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 89.71</b><small>估值帶 59.74–128.8</small><small>現價 106.5 · 估值帶內 · 距基準 -15.8%</small><small>2026 Q3 累計 EPS 3.41 → 年化 4.55</small><small>電子零組件同業 P/E 13.14／19.73／28.32 · n=142 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.tpex.org.tw/openapi/v1/tpex_mainboard_peratio_analysis" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>偏多 +19.8</b><small>熱度 39 / 信心 20</small><small class="risk">情籌混合</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZU01zRkEwOERxTkRlR0FUbEg0SHQ0UlJHZ3l2a2Vac2g0aHBvYWp2aE5QNWpOM05IUUg3cWVFVVJqUXlyVWg2U0VkX3V0cE5RLUlqd1hHLXRxS1dNZy1LSA?oc=5" target="_blank" rel="noreferrer">熱門股／玻纖布族群噴發！台玻、富喬、德宏、建榮同飆漲停 南亞一度漲逾9%<small>非凡新聞台 · 12/17</small></a><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFBqdU5mT1d4a2MxYy13WGYwb3FtMVF6bmdHUFA2bzBmZVU1ZVREV3ZlaURnVmtVR05JZ0VTWURxeVotTUVIdzBJMEhLd3hOM2NwMFYzOFRsaWtmbElacHF2Rk80VElqcDdtMmc?oc=5" target="_blank" rel="noreferrer">台玻、富喬攜手飆漲停！法人估高階玻纖布明年再漲2成它獲利估暴增109％：1款布撐起逾6成EPS - 上市櫃<small>旺得富理財網 · 12/17</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=2891" target="_blank" rel="noreferrer"><strong>2891</strong> 中信金</a><small class="status status-risk">風險警示 · 7 分</small><small>迴避，等待籌碼翻正</small></td>
+          <td><b>-4.2</b><small>法人 -79,349 張 / 0 天</small></td>
+          <td><b class="status status-risk">未命中 · 21</b><small>基本面偏正向；流動性足夠；留意未站月線、中期均線未翻多</small></td>
+          <td><b>-30,065 張</b><small>近3日 -59,851 / 連續 -7 日</small></td>
+          <td><b>2.6</b><small>相對大盤 -24.9%</small></td>
+          <td><b>量比 2.53</b><small>確認分 -5.7</small><small class="risk">收盤跌破20日線；20日線低於60日線；近20日弱於大盤；法人買盤減速</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>-0.24 pp</b><small>1000張 -0.22 pp</small></td>
+          <td><span class="positive">累計營收年增 +13.6%；2026 Q3 累計 EPS 3.18</span><small class="risk">單月營收年增 -37.9%</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=2891" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 46.98</b><small>估值帶 27.56–53.59</small><small>現價 54.60 · 高於估值帶 · 距基準 -14.0%</small><small>2026 Q3 累計 EPS 3.18 → 年化 4.24</small><small>金融保險同業 P/E 6.50／11.08／12.64 · n=39 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.twse.com.tw/rwd/zh/afterTrading/BWIBBU_d?date=20261217&amp;selectType=ALL&amp;response=html" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>情緒高漲 +44.4</b><small>熱度 100 / 信心 100</small><small class="risk">熱門但法人撤退</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMikANBVV95cUxPUTM0Z3A5UTNDaUp1a2ZqUUtTVTFrYXBWYjlac1hhaUpOek9EU1VmN0JSNXA4TXJkdkR5d0NfTEp5TGV5NHQyNFp4R3cyYWt1UkFEZjhPT1pacnhIb3h3VDlLcHhIcU9sMDZheUx2Ym93NlhmRVJYVnRpLS1HdWlFUTY1T19ENnozcFA4R0lvUWlqVUdRUzBvWFJvM2NHdUdNUGNZeUxzS0ppQVFTbzVkcXBWOUwyRzRHS1gtUFlBSkdBYldyX3Q2cHlHM3B2VDF3Q3pYVS02cEhzNXUtRW1OUnRRcGhFVUxWX25KYmRMclJJdGY0Vm9GSGsyb041WlR2NnAydTREbk40THM0NzE2SnhmX0FycTJkb2Y3QjZ0WWtvZTNPSGpLX3Y2MGNuNUtpRnVSbERYVmYwMk9CY0RrcGRJVXVOTjk1LUVxV0dqcEg2UEJPeWFhQWhIT1hmc3JTU2lGQ1ctdHd5VmhDbjNva3E2UVlIZ0hYZ1gxSllHM01sdE5HcHBkdFVuZzBCUjhh?oc=5" target="_blank" rel="noreferrer">【Follow法人】外資甩賣華通、緯創破萬張 反手敲進萬張中信金<small>Yahoo股市 · 12/17</small></a><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VQWlwYzFfXzNkQVRlQ0hpY2VlS1RiNlFRMGR6Y21Nd19FSEdIcHlfLWJpWnpCRDBjSnUxNkZPbEdtWnB2U2NUbUVzQkk2cE9NaWfSAVBBVV95cUxQMVpwX00yWlhrRFllMU5WdDVUTlIzLW4zM0hmc0p2VHdIWmdxYzhXdC04NW12QWtrR2lmbE1NRmpvbkd2dDVJdk5zZUkwc21oNg?oc=5" target="_blank" rel="noreferrer">安泰銀被併購溢價2成、爆量鎖漲停　中信金挫低逾4％<small>ETtoday財經雲 · 12/17</small></a></td>
+          <td class="news"><a href="https://www.ptt.cc/bbs/Stock/M.1797418436.A.BF4.html" target="_blank" rel="noreferrer">[新聞] 中信金併安泰銀 晚間7:30在證交所開記者<small>PTT Stock · 12-16 · 68 留言</small></a><a href="https://www.ptt.cc/bbs/Stock/M.1797423837.A.985.html" target="_blank" rel="noreferrer">[新聞] 中信金砸310億元收購安泰銀 每股20.6元<small>PTT Stock · 12-16 · 51 留言</small></a></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=3209" target="_blank" rel="noreferrer"><strong>3209</strong> 全科</a><small class="status status-risk">風險警示 · 36 分</small><small>迴避，等待籌碼翻正</small></td>
+          <td><b>-4.5</b><small>法人 -3,262 張 / 2 天</small></td>
+          <td><b class="status status-risk">未命中 · 42</b><small>法人買盤加速；基本面有支撐；動能強但未過熱；留意未站月線、中期均線未翻多</small></td>
+          <td><b>+3,453 張</b><small>近3日 +328 / 連續 +2 日</small></td>
+          <td><b>52.4</b><small>相對大盤 -3.3%</small></td>
+          <td><b>量比 0.72</b><small>確認分 -0.6</small><small class="risk">收盤跌破20日線；20日線低於60日線；近20日弱於大盤</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>-0.16 pp</b><small>1000張 -0.10 pp</small></td>
+          <td><span class="positive">單月營收年增 +46.8%；累計營收年增 +61.2%；2026 Q3 累計 EPS 5.02</span><small class="risk">2026 Q3 累計營益率 3.2%</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=3209" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 59.17</b><small>估值帶 42.70–77.78</small><small>現價 42.70 · 低於估值帶 · 距基準 +38.6%</small><small>2026 Q3 累計 EPS 5.02 → 年化 6.69</small><small>電子通路同業 P/E 6.38／8.84／11.62 · n=27 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.twse.com.tw/rwd/zh/afterTrading/BWIBBU_d?date=20261217&amp;selectType=ALL&amp;response=html" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>中性分歧 +0.0</b><small>熱度 39 / 信心 20</small><small class="risk">情籌混合</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zb2JUSEZUeE5hV1ZtSURfMVI5YTZZV0ZZY21KQlNiRC14Y2lqR19CMmZiUWpDU0R5SmlpQVY4SjhUX1lIMkE3OGlrRjZGdGxKZmhzMmo5ckk?oc=5" target="_blank" rel="noreferrer">3209 全科- 天神，來了。 耐能活了。全科噴油？ - 股市爆料同學會<small>CMoney · 12/16</small></a><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxNanRvN2hOcHBUOHY3UTZKbE1pUHFjajN0WlBRZ25lXzJqWjg4dnY4Z2t0WTlId2pPaFFyUlhuelNSWkJkbjRjX3Z1ZkRPUkJOWGtHRV9pbGpKMnpSMl9IZmlhZE5wYTIxU3g5b2lXdFJIMW5VRS13X0lrWDRUWjJxYWNtbndkeXpTVVJLTXBB?oc=5" target="_blank" rel="noreferrer">【11:37 即時新聞】全科(3209)盤中走強，電子通路族群題材受關注<small>CMoney投資網誌 · 12/04</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=8213" target="_blank" rel="noreferrer"><strong>8213</strong> 志超</a><small class="status status-risk">風險警示 · 36 分</small><small>迴避，等待籌碼翻正</small></td>
+          <td><b>-3.2</b><small>法人 -1,587 張 / 1 天</small></td>
+          <td><b class="status status-risk">未命中 · 37</b><small>法人買盤加速；基本面有支撐；流動性足夠；留意未站月線、中期均線未翻多</small></td>
+          <td><b>+322 張</b><small>近3日 -660 / 連續 +1 日</small></td>
+          <td><b>43.7</b><small>相對大盤 -2.6%</small></td>
+          <td><b>量比 0.40</b><small>確認分 -1.5</small><small class="risk">收盤跌破20日線；20日線低於60日線；成交量不足</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>-0.01 pp</b><small>1000張 -1.11 pp</small></td>
+          <td><span class="positive">單月營收年增 +47.5%；累計營收年增 +26.3%；2026 Q3 累計 EPS 2.13</span><small class="risk">2026 Q3 累計營益率 5.0%</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=8213" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 56.20</b><small>估值帶 37.63–80.43</small><small>現價 33.60 · 低於估值帶 · 距基準 +67.3%</small><small>2026 Q3 累計 EPS 2.13 → 年化 2.84</small><small>電子零組件同業 P/E 13.25／19.79／28.32 · n=142 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.twse.com.tw/rwd/zh/afterTrading/BWIBBU_d?date=20261217&amp;selectType=ALL&amp;response=html" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>偏空 -19.8</b><small>熱度 39 / 信心 20</small><small class="risk">情籌混合</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMnJxZ2o2M3BJRjJTTDY5V0xQQktOQ1lKX05nNjFIV3lvU1Z6cUFmZDlBczIwT1J6WFhnTkxsa3RGZGRqTjZ4MVdwWlFPdXB2RmF3T0lsOXhkMmZsWGR2NUZGa0UzdlI4cUFnMjJSTzNEcHllZU1FWmRjd2k0SnNnaG9pSndmWHBs?oc=5" target="_blank" rel="noreferrer">《外資賣超19-10》群益證(501)、志超(477)、星宇航(470)<small>富聯網 · 12/17</small></a><a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xTEYwTzFZV1ZvcFpjb3hqbXJfR0R4WXNKczAxX2NCbk5PUjV4dEo3NG9TMThWYXFKTXdkTXJMNVBDalRRa2QwWTVhdm5oam8?oc=5" target="_blank" rel="noreferrer">營收速報 - 志超(8213)11月營收22.90億元年增率高達47.52％<small>鉅亨網 · 12/10</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=6190" target="_blank" rel="noreferrer"><strong>6190</strong> 萬泰科</a><small class="status status-risk">風險警示 · 25 分</small><small>迴避，等待籌碼翻正</small></td>
+          <td><b>-4.4</b><small>法人 -1,509 張 / 1 天</small></td>
+          <td><b class="status status-risk">未命中 · 41</b><small>相對大盤偏強；基本面有支撐；流動性足夠；留意未站月線、中期均線未翻多</small></td>
+          <td><b>-2,720 張</b><small>近3日 -2,358 / 連續 -3 日</small></td>
+          <td><b>41.0</b><small>相對大盤 +0.8%</small></td>
+          <td><b>量比 0.74</b><small>確認分 -3.6</small><small class="risk">收盤跌破20日線；20日線低於60日線；法人買盤減速</small></td>
+          <td><b>-0.0%</b><small>融資 -4 張 / 融券 -13 張</small></td>
+          <td><b>+2.14 pp</b><small>1000張 +2.38 pp</small></td>
+          <td><span class="positive">單月營收年增 +61.5%；累計營收年增 +37.5%；2026 Q3 累計 EPS 2.62</span><small class="risk">2026 Q3 累計營益率 7.9%</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=6190" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 73.88</b><small>估值帶 47.79–126.2</small><small>現價 60.10 · 估值帶內 · 距基準 +22.9%</small><small>2026 Q3 累計 EPS 2.62 → 年化 3.49</small><small>通信網路同業 P/E 13.68／21.15／36.14 · n=59 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.tpex.org.tw/openapi/v1/tpex_mainboard_peratio_analysis" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>中性分歧 +9.9</b><small>熱度 46 / 信心 30</small><small class="risk">情籌混合</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxOTkI3MW9YNG9mdko4MXRyUkxMLVFpZlQwR2F3TFlHOUJrVHROczBDN2M5NWRjZXIwQV9MZ3pnZTZ4WmNqM2tIdExwNFE3QUpsdjhkV2FjdGx0aHFwS0hpZVR2WmJlRGc2Zjk5cjlMR2RMSFVITjhjbnNfeXdlbjFVYm1neUZPRVphcm1mR24wek5uQQ?oc=5" target="_blank" rel="noreferrer">萬泰科搶衛星/AI線材訂單，明年新廠完工擴產<small>台視全球資訊網 · 11/30</small></a><a href="https://news.google.com/rss/articles/CBMijwNBVV95cUxPb2FEWENIVmx6enFNNl9FMnYtZWFrWHFSQXM3UTY4YkJNNjNTR3BqdElidVpsak11OWtfM0ZlcW5SYVJqTWd2OEdQMHlUN2doZXliRGZSNGtxbWE5a0YzdnBuVnM5bXpHekZFcTNFNlkzZnBmbng5WWxuejdwZ2lXYUxuX2ZzZ1JhTnFhLTk3SURSWm15WEhVamtXSnB6TXQ0dVdQOFU5bE1xbXJQSXlEbVJ4OWVaREtHMk5LVWtncHZSV3RrUDR6ZUFpN3k3TXRLMVNfR1JSb0pnMldpUURKTnh2WDUtZFF1MEYwcXk2VUNraTd2UnRBc3lYcmNsY05yQW1Mak5MdXdyUm5jLXdCUDAtRXpvOVZaRUNXdDRsSkVrWHdLSTVvaUlzZk8zR3dPdV9QdEo0Qm5NdDEwSzJ4REkzcWhmeUtVZHZiX19EeEliZXdYNlRuYjNMWHZBdDV0T21RZmtEM21uUmE0Zk5kUHZmRlZKT1hRT2VBTWNUTjVsQWI0ZUkxQjhuelBmYUE?oc=5" target="_blank" rel="noreferrer">低軌衛星兩樣情！「這太空板大廠」借券爆1.5萬張跌停 台燿殺半根、萬泰科重挫4.98%<small>Yahoo股市 · 12/14</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=2104" target="_blank" rel="noreferrer"><strong>2104</strong> 國際中橡</a><small class="status status-risk">風險警示 · 12 分</small><small>迴避，等待籌碼翻正</small></td>
+          <td><b>-3.1</b><small>法人 -4,205 張 / 1 天</small></td>
+          <td><b class="status status-risk">未命中 · 7</b><small>法人買盤加速；留意未站月線、中期均線未翻多</small></td>
+          <td><b>+450 張</b><small>近3日 -1,793 / 連續 -3 日</small></td>
+          <td><b>29.1</b><small>相對大盤 -14.6%</small></td>
+          <td><b>量比 0.49</b><small>確認分 -3.8</small><small class="risk">收盤跌破20日線；20日線低於60日線；近20日弱於大盤；成交量不足；流動性偏低</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>-0.56 pp</b><small>1000張 -1.17 pp</small></td>
+          <td><span class="positive">單月營收年增 +6.3%</span><small class="risk">累計營收年增 -8.6%；2026 Q3 累計 EPS -1.55；2026 Q3 累計營益率 -15.3%</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=2104" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>不適用</b><small>年化 EPS 非正數，不適合使用本益比估值</small></td>
+          <td><b>中性分歧 +0.0</b><small>熱度 39 / 信心 20</small><small class="risk">情籌混合</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNa1pNd3AzenplV2xwN2lmZ1FOSXRQSlNTYTVNSWlVWl9aLTBlSzJUcm95b051LU8wMC1FbDhEQWxHNGpIR081czFYMTc4RUVzWE51QXZMQTd2T011S3UzVHhOV000SWRRbFRLUWlpaXp0MnVoODVOQlZ3RnpJWTdaX3Q4ZzY?oc=5" target="_blank" rel="noreferrer">國際中橡 2026-12-11 法說會<small>BigGo 財經 · 12/12</small></a><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CYzR4VU5QRnhUcTFrMWFvU3B3UjVpblNvSmJrcElCSGZ5QlMyYjhsMjdxcHlLXzBSczdKOEp2QkZZMy1yZ09FQ29uQkpUYkdqdzBLMzZtaWJSNVA4UTFzVm5NajFiZw?oc=5" target="_blank" rel="noreferrer">【國際中橡投資控股FY2026 Q3 法說會】中橡前三季每股虧1.55元、毛損7.4億元董事長辜公怡坦言「8年來最辛苦一年」<small>BigGo 財經 · 12/11</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=6269" target="_blank" rel="noreferrer"><strong>6269</strong> 台郡</a><small class="status status-risk">風險警示 · 14 分</small><small>迴避，等待籌碼翻正</small></td>
+          <td><b>-3.5</b><small>法人 -1,724 張 / 1 天</small></td>
+          <td><b class="status status-risk">未命中 · 12</b><small>法人買盤加速；流動性足夠；留意未站月線、中期均線未翻多</small></td>
+          <td><b>+840 張</b><small>近3日 -616 / 連續 -1 日</small></td>
+          <td><b>34.4</b><small>相對大盤 -12.2%</small></td>
+          <td><b>量比 0.51</b><small>確認分 -2.4</small><small class="risk">收盤跌破20日線；20日線低於60日線；近20日弱於大盤；成交量不足</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>-2.20 pp</b><small>1000張 -3.08 pp</small></td>
+          <td><span class="positive">累計營收年增 +1.4%</span><small class="risk">單月營收年增 -1.4%；2026 Q3 累計 EPS -4.83；2026 Q3 累計營益率 -11.6%</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=6269" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>不適用</b><small>年化 EPS 非正數，不適合使用本益比估值</small></td>
+          <td><b>中性分歧 +0.0</b><small>熱度 46 / 信心 30</small><small class="risk">情籌混合</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYmpHM2wxS1lpTG9UZmlQSUhvYnppLTZpWVZaQ0NZU0I2WjlIc2JOV0V6T0p6Z1dWeTg3SVIyRWphZlFHT3V2VGhrZXltTDlDOGluZGRSMlRJYUl5WFhsREFVOXVvaGtyRlVveURBZl9WYlB5ZEdpMXpnTlRMWXUxR3N4cEtUWHcz?oc=5" target="_blank" rel="noreferrer">《外資賣超19-8》和碩(768)、台郡(763)、中鼎(743)<small>富聯網 · 12/17</small></a><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBleks1RFhNOTlaYnM2ZzhTUnZEcWVySmxOVUdJRjBncG93a3VuWmVIcFRrbW9pWlJOQmhXOUpkbnMxVE1qNUhqOHhPT2pUMTZoblhiaGk4eXVlekRDTlJ6cC1rZUxuQQ?oc=5" target="_blank" rel="noreferrer">台郡毛利率回升仍虧損，AI與PTFE能把獲利帶回來嗎？<small>口袋證券 · 11/05</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=6443" target="_blank" rel="noreferrer"><strong>6443</strong> 元晶</a><small class="status status-risk">風險警示 · 0 分</small><small>迴避，等待籌碼翻正</small></td>
+          <td><b>-4.4</b><small>法人 -3,963 張 / 1 天</small></td>
+          <td><b class="status status-risk">未命中 · 11</b><small>流動性足夠；留意未站月線、中期均線未翻多</small></td>
+          <td><b>-1,497 張</b><small>近3日 -2,821 / 連續 -2 日</small></td>
+          <td><b>40.7</b><small>相對大盤 -7.6%</small></td>
+          <td><b>量比 0.47</b><small>確認分 -6.2</small><small class="risk">收盤跌破20日線；20日線低於60日線；近20日弱於大盤；成交量不足；法人買盤減速</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>-1.57 pp</b><small>1000張 -0.93 pp</small></td>
+          <td><span class="positive">尚無明確成長訊號</span><small class="risk">單月營收年增 -31.5%；累計營收年增 -36.3%；2026 Q3 累計 EPS -1.51</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=6443" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>不適用</b><small>年化 EPS 非正數，不適合使用本益比估值</small></td>
+          <td><b>偏空 -29.7</b><small>熱度 46 / 信心 30</small><small class="risk">情籌雙弱</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxPWEFINUhNMlZqM1p0aGpGUXhmcFZCRlM3VF90SkxaV3pQMXg1eEVMQVNNOXNfZEVjR2Q2Sm5sQ3habGJHbHA1aTRXOFdRdnVieDJyS0N4WFk2cTlYZGlRdllFTDg4VGd5REdxQldfc1luRDlOTnZNR0JuMkdVZUJ3ZE5wdFE2dDBUeHUzVWR3?oc=5" target="_blank" rel="noreferrer">【12:37 即時新聞】元晶(6443)股價走強，太陽能族群資金回流成焦點<small>CMoney投資網誌 · 12/16</small></a><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yUHVubzYyeFNUVFZmX0dMTTNkSk05em9aUzFVZ294T0Y2RjZKeW9xd1VXSEU0ZnVVdnhOM2FPSFJLUXpqSV9WMW9fc3pqMTlCb0hxWnRPSUE?oc=5" target="_blank" rel="noreferrer">6443 元晶- 今天的元晶跟聯合下跌主要受隔日沖主力影響，反而可留意分批布局- 股市爆料同學會<small>CMoney · 12/17</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr>
+        <tr>
+          <td><a class="stock-link" href="https://norway.twsthr.info/StockHolders.aspx?stock=2897" target="_blank" rel="noreferrer"><strong>2897</strong> 王道銀行</a><small class="status status-risk">風險警示 · 21 分</small><small>迴避，等待籌碼翻正</small></td>
+          <td><b>-4.6</b><small>法人 -14,111 張 / 0 天</small></td>
+          <td><b class="status status-risk">未命中 · 26</b><small>量價健康；基本面偏正向；流動性足夠；留意未站月線、中期均線未翻多</small></td>
+          <td><b>-243 張</b><small>近3日 -7,215 / 連續 -8 日</small></td>
+          <td><b>28.2</b><small>相對大盤 -7.1%</small></td>
+          <td><b>量比 1.12</b><small>確認分 -2.9</small><small class="risk">收盤跌破20日線；20日線低於60日線；近20日弱於大盤；法人買盤減速</small></td>
+          <td><b>-%</b><small>融資 - 張 / 融券 - 張</small></td>
+          <td><b>-0.03 pp</b><small>1000張 +0.06 pp</small></td>
+          <td><span class="positive">累計營收年增 +22.3%；2026 Q3 累計 EPS 0.80</span><small class="risk">單月營收年增 -16.1%</small><a class="source-link" href="https://mops.twse.com.tw/mops/#/web/home/company?code=2897" target="_blank" rel="noreferrer">來源：公開資訊觀測站</a></td>
+          <td><b>基準 NT$ 11.83</b><small>估值帶 6.93–13.97</small><small>現價 9.53 · 估值帶內 · 距基準 +24.1%</small><small>2026 Q3 累計 EPS 0.80 → 年化 1.07</small><small>金融保險同業 P/E 6.50／11.09／13.10 · n=39 · 信心較高</small><small class="risk">以 Q3 累計 EPS 年化，不等同分析師全年預估</small><a class="source-link" href="https://www.twse.com.tw/rwd/zh/afterTrading/BWIBBU_d?date=20261217&amp;selectType=ALL&amp;response=html" target="_blank" rel="noreferrer">來源：TWSE／TPEx 每日本益比</a></td>
+          <td><b>樣本不足 +0.0</b><small>熱度 28 / 信心 10</small><small class="risk">情緒樣本不足</small></td>
+          <td class="news"><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxPdHdEWHRWbFpzZEt2Wm9RSERvQVBLMFcwWjY2VWdKcl9jTDMzTFBIanNaSldQZ1BZVGhydjJ2Z2VtSkdMX2Q1NGE3b2Z3TlFfTWdDNl9KMk1qMm41NjR3aWhyYUxxWFFmOUZDbkxVOHpOR1ZwUk1uVlczal85WENQYVZJRnFVQ1MxNTEzSkhR?oc=5" target="_blank" rel="noreferrer">【12:53 即時新聞】王道銀行(2897)盤中平盤整理，外資持續調節成焦點<small>CMoney投資網誌 · 12/07</small></a></td>
+          <td class="news"><span>近期沒有明確提及本股的論壇樣本</span></td>
+        </tr></tbody></table></div>
+      </section>
+    
+  <section class="band history"><div class="section-head"><div><span class="eyebrow">BACKTEST</span><h2>長期規律追蹤</h2></div><p>每次訊號後自動補算1、5、10、20個交易日報酬；樣本不足時不做結論。</p></div><div class="history-grid"><figure><img src="historical_performance.png" alt="四類訊號歷史績效"></figure><div class="table-wrap"><table class="history"><thead><tr><th>訊號組別</th><th>1日</th><th>5日</th><th>10日</th><th>20日</th></tr></thead><tbody><tr><th>低檔集中</th><td><b>-0.31%</b><small>勝率 45% / n=1437</small></td><td><b>-1.85%</b><small>勝率 42% / n=1375</small></td><td><b>-4.95%</b><small>勝率 34% / n=1295</small></td><td><b>-9.15%</b><small>勝率 24% / n=912</small></td></tr><tr><th>強勢過熱</th><td><b>+0.01%</b><small>勝率 44% / n=1387</small></td><td><b>-0.64%</b><small>勝率 44% / n=1345</small></td><td><b>-3.06%</b><small>勝率 36% / n=1298</small></td><td><b>-9.17%</b><small>勝率 27% / n=1272</small></td></tr><tr><th>價籌背離</th><td><b>-0.37%</b><small>勝率 43% / n=1312</small></td><td><b>-2.45%</b><small>勝率 36% / n=1291</small></td><td><b>-4.32%</b><small>勝率 29% / n=1211</small></td><td><b>-8.98%</b><small>勝率 27% / n=1017</small></td></tr><tr><th>同步轉弱</th><td><b>-0.36%</b><small>勝率 44% / n=3735</small></td><td><b>-1.69%</b><small>勝率 38% / n=3571</small></td><td><b>-3.67%</b><small>勝率 35% / n=3394</small></td><td><b>-7.96%</b><small>勝率 29% / n=3096</small></td></tr></tbody></table></div></div></section>
+  <section class="band"><div class="section-head"><div><span class="eyebrow">SENTIMENT</span><h2>市場消息溫度</h2></div><p>新聞與公開論壇只作為情緒代理變數；反諷、同溫層和熱門事件都可能造成偏差，因此同步顯示樣本與信心度。</p></div><ul class="market-news"><li><a href="https://news.google.com/rss/articles/CBMixwJBVV95cUxQNFczUi1Ia1MxemtNZDVYby01SVE3LWlxZzdwclA4T2ExQlpfU3NpUTZ1bGxPWlVXZHJyakliaWxtRlVOS2Ria1dkNl9MU1A2UzhPOFZaM2lwYTRtNUtfYVljYVBJMzRmMkVoUmdsbDVfVlRZNE5GbUUzQThCTHZ4SV9HMENLcENiT1NubExLQXVEYjd0MGdzVTZKUTFSUEppQW1rakxZaUFnTU9fQXo3dGRvSVozUDEzVjZVZHhLUmJhbkU3a3hzWHFUN0prVUg2SEN0Qkdva0dRNzlxNnBsUlNyMkg3dXRPZ3lua3RtM1ZObGh1WFJEOVhtOXcwYjF0djV4WE9ZMzl5SVhsQm1JNDJhNzlUOUloR1FaRE5XZDZGYXpBSFZxZlpmM3VPLXp2ZnU2bTBhYlJJcHdOWjBxRnRSc1NTV1U?oc=5" target="_blank" rel="noreferrer">台股重挫926點！投信砍得比外資兇 「這類股」賣最多 - Yahoo股市</a><span>Yahoo股市</span></li><li><a href="https://news.google.com/rss/articles/CBMi5gVBVV95cUxQVnJZYXRwQS05RDRYcS16RUhmV0Fpc2c3bm1fTjJCaDAxbUhLMXJsRHdMVHFiUTFEV1JwVW9jUVBEbVVqd0lmTEtILTRoR3diNUhIc1hTWk5QZHlZT1UtSkZ4NnNSekFKOFNqeGhtalZpeDBWVWoxU01FZ0RzZ0l3QUhybVpLbTRDUG9TNVJ0NHU5OWlpWVR1Um0zaHlFU2FBbnVZTmRtZVBHLWVZdnhydkNENTdEeG55UlNmZVFNOXo0WXhVOFI5d1YtYTZIWV9nZENnMDlBbkI2SlFqNHRIM1BGNnduZWRJcUR0N0xmRm9WQWtsd3AxUmJET1NmcTNSSWxhT0o5NXRtM21mRlNOSGRSOE1LWVpldUktdUhUdWd6VVNBT2xwY1BCME9TV05PeXlUbi1IU2JqWXU1YkJkT2NXMk92SDFJRnJPSzlLWHR0ME1GQlp5b0JHVWE5SDB1anBPVVBJeGF4NE9nWldNUnMwaHpkRklORV9vV19XUzlZT0FoSHRCVEszMEhvaFRPTDZBU3BRcGtIck93VGM4UEYySXRNQ1gxUkc5Y1Ruc2d4anY4bG1sVGZacW94RHgyNHMyMC16UDc2T3pRWUw2QmhsYVdyQW1Ja3JMc0p6cjlON1psUFJBOVZWYnpJcXRWRjBWVXZMLWUyWk85U3RYNWI3M1pRSm04N2I1MGpUVUV5YjNScGgtSFFaMDB5VzFTQXhFM2xRTkYzTVpEVDczYy13ZTBPLURXNnU1RWx0YVFxOHFtbEphTEFodHZ6dlAtY2JGdU9NbU85UGdVUmZnd2hZMjlpcjVMYjBMYUMxMTR4VzBzSE9QT1diZWlxdEdURXpLQldIWHR0VmJSZFFqZUhydzBOcUQwbDhTOXV6bk5CTU5vdGE3bjN6QTlwT2dTYjdJNHZ4eHdkdnowSHZrQXp6OEhOcUxqbDBINGRYSnZQUGhfNS1PS0V2M2VXUTZBcHZDeGNB?oc=5" target="_blank" rel="noreferrer">【1216台股盤前】權值股遭提款、加權重挫926點，外資期現貨雙殺、投信同步調節逾200億，營收創高策略逆勢鎖定【麗臺】、【微端】、【騰輝電子-KY】｜豐雲學堂2026 年 12 月 - 永豐金證券</a><span>永豐金證券</span></li><li><a href="https://news.google.com/rss/articles/CBMifEFVX3lxTFBHaDJtbFJHR1A0Z080LUs0RmVEVGNXVGs3dFpPcFRtSXM2X2FnLTlTTmoyR08xQ2lFaEpjV0pxNHNyWXFCVWlMVXNsTDFsc2MwLUQ4SVVNZ2JqRFZReHpYLWJweGZXVl9qUG1ENXYwOFNtRDk2Z01KQlBwQk4?oc=5" target="_blank" rel="noreferrer">外資又落跑？逆勢賣超96億元！投信力挺台股飆1,400點收復10日線| 股市要聞| 股市 - UDN</a><span>UDN</span></li><li><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xUlpDOHlodUxKLVZ5endjeDhrZ01TZ2lLelpxMkdqUGtBdDBxZ05aQm5UWEpnX0xtdWNueHhFcUJVSlBuOHpTVFpKTkN4Sm1CQk1rbnZaQnNuOHBnSHNvLVh6Yk1Jdw?oc=5" target="_blank" rel="noreferrer">台股跌 926 點，投信賣超 213.99 億元創紀錄、外資賣超 89.77 億元 - 口袋證券</a><span>口袋證券</span></li><li><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9KdG9TVjJ1ZS1zWG04YkRLUU8zSENhQzRKemVVbHgyMFJKRDI0elZCMExjMnpBM0hGNlVaRkFzYlBMYzl5bTE5cWhLdGlPNWM5YUU2dG85QVRBeTdlamJ0bTdSVUdsemNQb1pxNnB2QQ?oc=5" target="_blank" rel="noreferrer">台股再殺926點！外資只賣89億、投信竟狂砍213.99億，內資防線失守了嗎？ - 理財周刊</a><span>理財周刊</span></li><li><a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE9mOXA4amRYamhjVEJXb18tcVV0NjVCOXdVUTduM1ltc21TZk5tUzdVNzN5ZEpkZVpKZzRzbXNPV2hFXy1EMmMzWG1kMWM?oc=5" target="_blank" rel="noreferrer">外資翻空、投信大買168億！台股收盤大漲1400點 玻纖布、光通訊火力全開 - 聚財網</a><span>聚財網</span></li><li><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GbHRYcXJGdmcxb0g3NXp5OUt3NUZESVRnaEkxaW9FcTJNUERuSVZjYTJDUDdvYnNLRUtIWlY5QlRwTGE4RVN3dElTWkZWVkJIeGNBcnBB?oc=5" target="_blank" rel="noreferrer">台股爆漲1400點 外資竟賣超 法人：後市緊盯4指標 - 東森電視</a><span>東森電視</span></li><li><a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVZjJOdFdjaGU0YjBwRW1jVHpPMEE5QnlMdm9pMGhoVVgtRWtJOTVNQklNU2ZzakNuWkUyTDBXa1BTMm1MMmxzYmVXNA?oc=5" target="_blank" rel="noreferrer">外資砍96億台股照樣噴！上市櫃近1900檔齊漲 只有「這千金股」逆勢收黑 - 三立新聞</a><span>三立新聞</span></li></ul></section>
+</main><footer>資料來源：TWSE、TPEx、MOPS OpenAPI、TDCC／神秘金字塔、Google News RSS、PTT Stock 公開頁面、Yahoo價格資料。EPS × P/E 為歷史累計 EPS 年化的相對估值篩選，未採用分析師預估 EPS，不能視為法人目標價或買賣建議。</footer>
+</body></html>
